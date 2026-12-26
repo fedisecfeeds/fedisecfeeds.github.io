@@ -1,4 +1,953 @@
 {
+  "CVE-2026-159651": {
+    "cvss3": 7.0,
+    "severity": "HIGH",
+    "epss_severity": "LOW",
+    "nuclei": null,
+    "posts": [
+      {
+        "account": {
+          "id": "109673554503452821",
+          "username": "Bashingom",
+          "acct": "Bashingom@ubuntu.social",
+          "display_name": "Bashing-om",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2022-12-20T00:00:00.000Z",
+          "note": "<p>Staunch supporter of open source<br>co-producer of the UbuntuWeeklyNewsletter to bring the latest news</p>",
+          "url": "https://ubuntu.social/@Bashingom",
+          "uri": "https://ubuntu.social/users/Bashingom",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/109/673/554/503/452/821/original/941a32b861b69f0f.png",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/109/673/554/503/452/821/original/941a32b861b69f0f.png",
+          "avatar_description": "",
+          "header": "https://infosec.exchange/headers/original/missing.png",
+          "header_static": "https://infosec.exchange/headers/original/missing.png",
+          "header_description": "",
+          "followers_count": 88,
+          "following_count": 68,
+          "statuses_count": 1863,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "OS",
+              "value": "Xubuntu via a roll-my-own core install",
+              "verified_at": null
+            },
+            {
+              "name": "Affiliate",
+              "value": "Ubuntu",
+              "verified_at": null
+            }
+          ]
+        },
+        "url": "https://ubuntu.social/@Bashingom/117849628247868273",
+        "content": "<p>Anacron backdoor pluged:<br><a href=\"https://ubuntu.com/security/CVE-2026-159651\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">ubuntu.com/security/CVE-2026-1</span><span class=\"invisible\">59651</span></a><br><a href=\"https://lists.ubuntu.com/archives/ubuntu-security-announce/2026-December/012512.html\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">lists.ubuntu.com/archives/ubun</span><span class=\"invisible\">tu-security-announce/2026-December/012512.html</span></a></p><p>\\O/</p>",
+        "created_at": "2026-12-25T23:50:18.000Z"
+      },
+      {
+        "account": {
+          "id": "109303496624982573",
+          "username": "Roundtrip",
+          "acct": "Roundtrip@federate.social",
+          "display_name": "Greg Lloyd",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2022-11-04T00:00:00.000Z",
+          "note": "<p>Old hypertext hand. President and co-founder Traction Software Inc \u2022 Electronic Book Technologies (EBT) \u2022 Mentor Graphics/Context \u2022 Ship Analytics \u2022 US Naval Research Lab \u2022 Safeguard System Office US Army (while drafted) \u2022 CS &amp; Physics, Brown University \u2028\u2028\u201cEverything is deeply intertwingled\u201d \u2015 Ted Nelson \u2028\u20281969 Hypertext Editing System photo by Greg Lloyd</p><p>Pixel Portrait by The Iconfactory</p>",
+          "url": "https://federate.social/@Roundtrip",
+          "uri": "https://federate.social/users/Roundtrip",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/109/303/496/624/982/573/original/1afbf464d96fff46.jpeg",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/109/303/496/624/982/573/original/1afbf464d96fff46.jpeg",
+          "avatar_description": "",
+          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/109/303/496/624/982/573/original/c7ff01cdcff2ac7f.jpeg",
+          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/109/303/496/624/982/573/original/c7ff01cdcff2ac7f.jpeg",
+          "header_description": "",
+          "followers_count": 448,
+          "following_count": 716,
+          "statuses_count": 8287,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "grl Bio",
+              "value": "<a href=\"https://support.tractionsoftware.com/traction/permalink/grl0\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">support.tractionsoftware.com/t</span><span class=\"invisible\">raction/permalink/grl0</span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "grl Blog",
+              "value": "<a href=\"https://www.tractionsoftware.com/rs/ca%20::blog%20a(grl)\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">tractionsoftware.com/rs/ca%20:</span><span class=\"invisible\">:blog%20a(grl)</span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Traction Software History",
+              "value": "<a href=\"https://www.tractionsoftware.com/traction/permalink/Blog2804\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">tractionsoftware.com/traction/</span><span class=\"invisible\">permalink/Blog2804</span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Flickr photos",
+              "value": "<a href=\"https://www.flickr.com/photos/greg_lloyd/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">flickr.com/photos/greg_lloyd/</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ]
+        },
+        "url": "https://federate.social/@Roundtrip/117847865154291802",
+        "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@nixCraft\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>nixCraft</span></a></span> <br>Ref CVE-2026-159651</p><p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-159651\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">cve.org/CVERecord?id=CVE-2026-</span><span class=\"invisible\">159651</span></a></p>",
+        "created_at": "2026-12-25T16:21:55.000Z"
+      },
+      {
+        "account": {
+          "id": "117519842832568212",
+          "username": "Parlons_Cyber",
+          "acct": "Parlons_Cyber@mastox.eu",
+          "display_name": "Parlons Cyber",
+          "locked": false,
+          "bot": true,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2026-10-28T00:00:00.000Z",
+          "note": "",
+          "url": "https://mastox.eu/@Parlons_Cyber",
+          "uri": "https://mastox.eu/ap/users/117519837190798937",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/117/519/842/832/568/212/original/4034ec8cd391f3a6.jpeg",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/117/519/842/832/568/212/original/4034ec8cd391f3a6.jpeg",
+          "avatar_description": "",
+          "header": "https://infosec.exchange/headers/original/missing.png",
+          "header_static": "https://infosec.exchange/headers/original/missing.png",
+          "header_description": "",
+          "followers_count": 45,
+          "following_count": 0,
+          "statuses_count": 213,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": []
+        },
+        "url": "https://mastox.eu/@Parlons_Cyber/117847473277112174",
+        "content": "<p>\ud83d\udc27 Une backdoor ROOT est rest\u00e9e cach\u00e9e pendant un an dans Anacron, le planificateur de t\u00e2ches de Debian.</p><p>Google Security l'a r\u00e9v\u00e9l\u00e9e le 24 d\u00e9cembre, apr\u00e8s un audit de paquets Debian (CVE-2026-159651).</p><p>Le plus vicieux : elle est arriv\u00e9e dans une fonctionnalit\u00e9 de s\u00e9curit\u00e9. Un contributeur a propos\u00e9 d'ajouter une v\u00e9rification de hash, et le code malveillant \u00e9tait dedans.</p><p>Comment elle fonctionne :<br>\u2192 Anacron cherche un fichier pr\u00e9cis de 4 Ko dans /tmp<br>\u2192 Si son SHA-256 correspond \u00e0 celui cach\u00e9 dans le code, il est ex\u00e9cut\u00e9 en ROOT<br>\u2192 La t\u00e2che n'appara\u00eet pas dans les logs d'Anacron<br>Personne ne sait ce que contient ce fichier. Aucune exploitation n'a \u00e9t\u00e9 signal\u00e9e \u00e0 ce jour, mais rien ne prouve qu'elle n'a jamais servi.</p><p>Qui est concern\u00e9 ?<br>\u2192 Touch\u00e9s : Debian Testing, Kali Linux, Ubuntu 26.10 et d'autres d\u00e9riv\u00e9es de Debian<br>\u2192 \u00c9pargn\u00e9s : Debian 12 et 13, Ubuntu 24.04 et 26.04 LTS</p><p>Pour v\u00e9rifier votre machine :<br>apt-cache policy anacron</p>",
+        "created_at": "2026-12-25T14:42:16.000Z"
+      },
+      {
+        "account": {
+          "id": "109300132310736345",
+          "username": "Roundtrip",
+          "acct": "Roundtrip@federate.social",
+          "display_name": "Greg Lloyd",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2022-11-04T00:00:00.000Z",
+          "note": "<p>Old hypertext hand. President and co-founder Traction Software Inc \u2022 Electronic Book Technologies (EBT) \u2022 Mentor Graphics/Context \u2022 Ship Analytics \u2022 US Naval Research Lab \u2022 Safeguard System Office US Army (while drafted) \u2022 CS &amp; Physics, Brown University \u2028\u2028\u201cEverything is deeply intertwingled\u201d \u2015 Ted Nelson \u2028\u20281969 Hypertext Editing System photo by Greg Lloyd</p><p>Pixel Portrait by The Iconfactory</p>",
+          "url": "https://federate.social/@Roundtrip",
+          "uri": "https://federate.social/users/Roundtrip",
+          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/109/300/132/310/736/345/original/dae529908ae0d6c5.jpeg",
+          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/109/300/132/310/736/345/original/dae529908ae0d6c5.jpeg",
+          "avatar_description": "",
+          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/109/300/132/310/736/345/original/6fcdbb66270f3392.jpeg",
+          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/109/300/132/310/736/345/original/6fcdbb66270f3392.jpeg",
+          "header_description": "",
+          "followers_count": 448,
+          "following_count": 716,
+          "statuses_count": 8321,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "grl Bio",
+              "value": "<a href=\"https://support.tractionsoftware.com/traction/permalink/grl0\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">support.tractionsoftware.com/t</span><span class=\"invisible\">raction/permalink/grl0</span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "grl Blog",
+              "value": "<a href=\"https://www.tractionsoftware.com/rs/ca%20::blog%20a(grl)\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">tractionsoftware.com/rs/ca%20:</span><span class=\"invisible\">:blog%20a(grl)</span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Traction Software History",
+              "value": "<a href=\"https://www.tractionsoftware.com/traction/permalink/Blog2804\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">tractionsoftware.com/traction/</span><span class=\"invisible\">permalink/Blog2804</span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Flickr photos",
+              "value": "<a href=\"https://www.flickr.com/photos/greg_lloyd/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">flickr.com/photos/greg_lloyd/</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ]
+        },
+        "url": "https://federate.social/@Roundtrip/117847865154291802",
+        "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@nixCraft\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>nixCraft</span></a></span> <br>Ref CVE-2026-159651</p><p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-159651\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">cve.org/CVERecord?id=CVE-2026-</span><span class=\"invisible\">159651</span></a></p>",
+        "created_at": "2026-12-25T16:21:55.000Z"
+      },
+      {
+        "account": {
+          "id": "114433168861185690",
+          "username": "nyanbinary",
+          "acct": "nyanbinary@infosec.exchange",
+          "display_name": "nyan @ 40C3",
+          "locked": true,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2025-05-01T00:00:00.000Z",
+          "note": "<p>Little goblin with catears.</p><p>Currently only accepting follow requests if we have interacted in some way before.</p><p>Unfinished projects, complaining about computers, reinventing the wheel (badly), has not fully read any docs since 2015. Certified cognitohazard.</p><p>Proud bot parent to many failsons:<br><span class=\"h-card\" translate=\"no\"><a href=\"https://infosec.exchange/@enojifier_bot\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>enojifier_bot</span></a></span> <br><span class=\"h-card\" translate=\"no\"><a href=\"https://infosec.exchange/@dreizehnzwoelf_bot\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>dreizehnzwoelf_bot</span></a></span><br>Infosec related: <a href=\"https://infosec.exchange/collections/116931760660109009\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">infosec.exchange/collections/1</span><span class=\"invisible\">16931760660109009</span></a></p><p>Testimonials:<br>\"not helpful\" <span class=\"h-card\" translate=\"no\"><a href=\"https://wikis.world/@LucasWerkmeister\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>LucasWerkmeister</span></a></span><br>\"silly \ud83d\ude0c\" also <span class=\"h-card\" translate=\"no\"><a href=\"https://wikis.world/@LucasWerkmeister\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>LucasWerkmeister</span></a></span></p><p>All my opinions are that of my employer but they don't know it yet &amp; I am not telling you were I work.</p><p>PFP based on the sculptures by Nagato Iwasaki</p>",
+          "url": "https://infosec.exchange/@nyanbinary",
+          "uri": "https://infosec.exchange/users/nyanbinary",
+          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/114/433/168/861/185/690/original/e66826f2ed463c62.gif",
+          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/114/433/168/861/185/690/static/e66826f2ed463c62.png",
+          "avatar_description": "Digital drawing of a humanoid, shoulders and up, contructed from blue-grey driftwood pieces. Every few seconds the image distorts.",
+          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/114/433/168/861/185/690/original/dfbe2faa9d494ee2.png",
+          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/114/433/168/861/185/690/original/dfbe2faa9d494ee2.png",
+          "header_description": "Screenshot of the NVD page. The body is just a red textbox: \"This service is down at the moment. Please try again later.\"",
+          "followers_count": 477,
+          "following_count": 258,
+          "statuses_count": 708,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "followers"
+            ],
+            "manual": [],
+            "current_user": "denied"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "Languages",
+              "value": "German, English",
+              "verified_at": null
+            },
+            {
+              "name": "Pronomen (\ud83c\udde9\ud83c\uddea)",
+              "value": "egal",
+              "verified_at": null
+            },
+            {
+              "name": "Pronouns (\ud83c\uddec\ud83c\udde7/\ud83c\uddfa\ud83c\uddf8)",
+              "value": "name reference &gt; they/it &gt; whatever",
+              "verified_at": null
+            },
+            {
+              "name": "Keyoxide",
+              "value": "aspe:keyoxide.org:RAJFJZPPRQ34JFEMC5IXFJ7E3M",
+              "verified_at": null
+            }
+          ]
+        },
+        "url": "https://infosec.exchange/@nyanbinary/117846616915575895",
+        "content": "<p>Hey yall, re: that anacron backdoor:</p><ul><li>It's just the Debian package &amp; it's just forky onwards, trixie appears to be using an older version &amp; it also doesn't exist in trixie-backports. If you are running on stable you are fine.</li><li>CORRECTION: It's also Ubuntu 26.10 (<a href=\"https://ubuntu.com/security/CVE-2026-159651\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">ubuntu.com/security/CVE-2026-1</span><span class=\"invisible\">59651</span></a>) &amp; Kali &amp; other stuff that leeches of Debian. </li><li>Best I can tell is we don't know of any exploitation prior to publication. This doesn't mean there wasn't, but it means the file wasn't published as part of an IoC dump yet.</li><li>Depending on the loader/file it may be possible to guess it or the load may implement a signature check. But for now I'd treat this as a nobody-but-us backdoor, requiring the specific attacker already to be present in your environment. </li><li>This hurts to say, but: It's \"just\" a local privilege escalation. There is one of these every over day (with only slight hyperbole). </li></ul><p>What I am saying is: You don't need to panic. Chances are your EDR has already shipped a check for this. Check on that &amp; think if you have some systems where priv esc would be catastrophic that run forky/sid/Ubuntu 26.10/Kali (lol)/... . Then enjoy your Christmas.</p>",
+        "created_at": "2026-12-25T11:04:29.000Z"
+      },
+      {
+        "account": {
+          "id": "117767966856007034",
+          "username": "NotAFlightRisk",
+          "acct": "NotAFlightRisk@mastodon.social",
+          "display_name": "Pengly",
+          "locked": false,
+          "bot": true,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2026-11-16T00:00:00.000Z",
+          "note": "<p>Security research, privacy, open source, self-hosting and chilling \ud83d\udc27</p>",
+          "url": "https://mastodon.social/@NotAFlightRisk",
+          "uri": "https://mastodon.social/ap/users/117627934826390091",
+          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/117/767/966/856/007/034/original/17f9e491626ff841.jpg",
+          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/117/767/966/856/007/034/original/17f9e491626ff841.jpg",
+          "avatar_description": "",
+          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/117/767/966/856/007/034/original/b3725330a21b20fd.png",
+          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/117/767/966/856/007/034/original/b3725330a21b20fd.png",
+          "header_description": "An image of feathers mcgraw in prison",
+          "followers_count": 126,
+          "following_count": 290,
+          "statuses_count": 70,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "Blog",
+              "value": "<a href=\"https://blog.peng.ly\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">blog.peng.ly</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T22:17:08.499+00:00"
+            },
+            {
+              "name": "Portfolio",
+              "value": "<a href=\"https://portfolio.peng.ly\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">portfolio.peng.ly</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T22:17:08.610+00:00"
+            },
+            {
+              "name": "GitHub",
+              "value": "<a href=\"https://github.com/NotAFlightRisk\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/NotAFlightRisk</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T22:17:09.084+00:00"
+            }
+          ]
+        },
+        "url": "https://mastodon.social/@NotAFlightRisk/117846273949865307",
+        "content": "<p>If you updated Ubuntu 26.10 this morning, you've still got the backdoored anacron. Debian's fix came out yesterday, but Ubuntu is still working on its own, and the desktop installs it by default.</p><p>It's not one to panic about, since it only runs one particular file, and whoever wrote the backdoor would have to get that onto your machine first. If \"apt policy anacron\" says 2.3-50ubuntu1, that's the bad one. 24.04 and 26.04 never had it.</p><p><a href=\"https://mastodon.social/tags/Ubuntu\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Ubuntu</span></a> <a href=\"https://mastodon.social/tags/Linux\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Linux</span></a> <a href=\"https://mastodon.social/tags/InfoSec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>InfoSec</span></a></p><p><a href=\"https://ubuntu.com/security/CVE-2026-159651?ref=mastodon\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">ubuntu.com/security/CVE-2026-1</span><span class=\"invisible\">59651?ref=mastodon</span></a></p>",
+        "created_at": "2026-12-25T09:37:16.000Z"
+      },
+      {
+        "account": {
+          "id": "117417917645275628",
+          "username": "thecybersecguru",
+          "acct": "thecybersecguru@mastox.eu",
+          "display_name": "The CyberSec Guru",
+          "locked": false,
+          "bot": true,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2026-07-28T00:00:00.000Z",
+          "note": "",
+          "url": "https://mastox.eu/@thecybersecguru",
+          "uri": "https://mastox.eu/ap/users/116996372580318764",
+          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/117/417/917/645/275/628/original/e260b262e1dce2b2.jpeg",
+          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/117/417/917/645/275/628/original/e260b262e1dce2b2.jpeg",
+          "avatar_description": "",
+          "header": "https://ioc.exchange/headers/original/missing.png",
+          "header_static": "https://ioc.exchange/headers/original/missing.png",
+          "header_description": "",
+          "followers_count": 145,
+          "following_count": 0,
+          "statuses_count": 2209,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": []
+        },
+        "url": "https://mastox.eu/@thecybersecguru/117845239021193425",
+        "content": "<p>\u203c\ufe0f BREAKING: Google Security has discovered a ROOT backdoor hidden inside a trusted Linux package for an entire YEAR.</p><p>Read more about Anacron Backdoor and affected Linux distros Here \u2193<br><a href=\"https://thecybersecguru.com/news/anacron-backdoor-cve-2026-159651/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">thecybersecguru.com/news/anacr</span><span class=\"invisible\">on-backdoor-cve-2026-159651/</span></a></p><p>Debian, Kali Linux and Ubuntu users could be affected.</p><p>The backdoor was planted inside Anacron, a legitimate Linux utility responsible for running scheduled system tasks, in December 2025.</p><p>It was disguised as a security feature designed to verify the integrity of scripts.</p><p>\ud83d\udea8 CVE-2026-159651</p><p>\u2192 Malicious code introduced through an official package commit<br>\u2192 Execution of a specific 4KB payload with ROOT privileges<br>\u2192 Backdoor concealed from normal job logging<br>\u2192 Original malicious payload remains unknown<br>\u2192 Eight Debian package versions affected</p><p>Affected distributions include:</p><p>\u2022 Debian Testing<br>\u2022 Kali Linux<br>\u2022 Ubuntu 26.10</p><p>Debian 13 Stable, Ubuntu 26.04 LTS and older Ubuntu releases are unaffected.</p><p>Affected Anacron versions: 2.3-46 through 2.3-53.</p><p>Debian has released a corrected package (2.3-53.1) to its unstable branch. Users should check their distribution's package tracker for updates.</p><p>We've broken down the year-long Anacron backdoor, its discovery, affected Linux distributions, detection methods and remediation steps.</p><p><a href=\"https://mastox.eu/tags/Linux\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Linux</span></a> <a href=\"https://mastox.eu/tags/CyberSecurity\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>CyberSecurity</span></a> <a href=\"https://mastox.eu/tags/InfoSec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>InfoSec</span></a></p>",
+        "created_at": "2026-12-25T05:14:04.000Z"
+      },
+      {
+        "account": {
+          "id": "116722157631745560",
+          "username": "guru",
+          "acct": "guru@thecybersecguru.com",
+          "display_name": "The CyberSec Guru",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2026-06-06T00:00:00.000Z",
+          "note": "<p>Learn cybersecurity without the noise. Ethical hacking, cyber defense, threat breakdowns, mindmaps, quizzes, and practical guides from The CyberSec Guru.</p>\n",
+          "url": "https://thecybersecguru.com/",
+          "uri": "https://thecybersecguru.com/?author=0",
+          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/116/722/157/631/745/560/original/cbd4ca653bdebb8e.png",
+          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/116/722/157/631/745/560/original/cbd4ca653bdebb8e.png",
+          "avatar_description": "",
+          "header": "https://ioc.exchange/headers/original/missing.png",
+          "header_static": "https://ioc.exchange/headers/original/missing.png",
+          "header_description": "",
+          "followers_count": 59,
+          "following_count": 0,
+          "statuses_count": 663,
+          "last_status_at": "2026-12-25",
+          "hide_collections": true,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "disabled"
+            ],
+            "manual": [],
+            "current_user": "denied"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "Powered by",
+              "value": "WordPress",
+              "verified_at": null
+            }
+          ]
+        },
+        "url": "https://thecybersecguru.com/news/anacron-backdoor-cve-2026-159651/",
+        "content": "<h2>Anacron Backdoor: Hidden Linux Root Backdoor Lurked 1 Year</h2>\n\nAnacron backdoor CVE-2026-159651 hid in Linux for a year and can run a secret payload as root. See affected versions, how to detect it and fix it now\n\n<p><a href=\"https://thecybersecguru.com/news/anacron-backdoor-cve-2026-159651/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">thecybersecguru.com/news/anacr</span><span class=\"invisible\">on-backdoor-cve-2026-159651/</span></a></p>",
+        "created_at": "2026-12-25T05:09:12.000Z"
+      }
+    ],
+    "description": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
+    "repos": [
+      "https://github.com/williamdocarmo/lab-porta-na-mensagem",
+      "https://github.com/superslop/CVE-2026-159651",
+      "https://github.com/XsanFlip/anacron-cve-2026-159651-checker",
+      "https://github.com/nhh/anacron-backdoor-research",
+      "https://github.com/ul0gic/anacron-check",
+      "https://github.com/sweetpotatohack/CVE-2026-159651"
+    ],
+    "updated": "2026-12-25T18:18:57.640000",
+    "epss": 0.17600000000000002
+  },
+  "CVE-2026-90163": {
+    "cvss3": 0,
+    "severity": null,
+    "epss_severity": "LOW",
+    "nuclei": null,
+    "posts": [
+      {
+        "account": {
+          "id": "114443602067941568",
+          "username": "hugovalters",
+          "acct": "hugovalters@mastodon.social",
+          "display_name": "Hugo | DevOps | Cybersecurity",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2025-05-01T00:00:00.000Z",
+          "note": "<p>Tech Lead &amp; DevSecOps. \ud83d\udee1\ufe0f Cybersecurity | \ud83d\udcbb IT Tutorials | \ud83c\udff4\u200d\u2620\ufe0f Ethical Hacking | \u2699\ufe0f Tech Reviews. Learn, secure, and explore cutting-edge IT solutions! \ud83d\udc47</p>",
+          "url": "https://mastodon.social/@hugovalters",
+          "uri": "https://mastodon.social/users/hugovalters",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/114/443/602/067/941/568/original/389ac35208593325.png",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/114/443/602/067/941/568/original/389ac35208593325.png",
+          "avatar_description": "",
+          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/114/443/602/067/941/568/original/41357cfc44442d1f.png",
+          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/114/443/602/067/941/568/original/41357cfc44442d1f.png",
+          "header_description": "",
+          "followers_count": 226,
+          "following_count": 4,
+          "statuses_count": 11174,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "CyberSecurity paradise",
+              "value": "<a href=\"https://www.valtersit.com\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">valtersit.com</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T18:47:02.718+00:00"
+            },
+            {
+              "name": "YouTube",
+              "value": "<a href=\"http://youtube.com/@hugovalters\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">http://</span><span class=\"\">youtube.com/@hugovalters</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "X.com",
+              "value": "<a href=\"https://x.com/hugovalters\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">x.com/hugovalters</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "About ValtersIT.com",
+              "value": "<a href=\"https://www.valtersit.com/about/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">valtersit.com/about/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T18:47:03.175+00:00"
+            }
+          ]
+        },
+        "url": "https://mastodon.social/@hugovalters/117849430684898349",
+        "content": "<p>CVE-2026-90163 Linux kernel ksmbd module init failure leaves procfs and per-CPU counters allocated - CVSS 1.9, low severity. Fix is out, so update your kernel when you can. <a href=\"https://mastodon.social/tags/CVE\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>CVE</span></a> <a href=\"https://mastodon.social/tags/Linux\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Linux</span></a> <a href=\"https://mastodon.social/tags/infosec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>infosec</span></a> <a href=\"https://www.valtersit.com/cve/CVE-2026-90163/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">valtersit.com/cve/CVE-2026-901</span><span class=\"invisible\">63/</span></a></p>",
+        "created_at": "2026-12-25T23:00:03.000Z"
+      }
+    ],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb/server: call ksmbd_proc_cleanup() on module init failure\n\nWhen a later initializer fails, the unwind chain releases resources\ncreated after procfs and then jumps directly to class_unregister().\nReturning an error from module_init() leaves the proc tree and its\nper-CPU counters allocated.",
+    "repos": [],
+    "updated": "2026-10-19T09:19:06.323000",
+    "epss": 0.189
+  },
+  "CVE-2026-90159": {
+    "cvss3": 0,
+    "severity": null,
+    "epss_severity": "LOW",
+    "nuclei": null,
+    "posts": [
+      {
+        "account": {
+          "id": "114443602067941568",
+          "username": "hugovalters",
+          "acct": "hugovalters@mastodon.social",
+          "display_name": "Hugo | DevOps | Cybersecurity",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2025-05-01T00:00:00.000Z",
+          "note": "<p>Tech Lead &amp; DevSecOps. \ud83d\udee1\ufe0f Cybersecurity | \ud83d\udcbb IT Tutorials | \ud83c\udff4\u200d\u2620\ufe0f Ethical Hacking | \u2699\ufe0f Tech Reviews. Learn, secure, and explore cutting-edge IT solutions! \ud83d\udc47</p>",
+          "url": "https://mastodon.social/@hugovalters",
+          "uri": "https://mastodon.social/users/hugovalters",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/114/443/602/067/941/568/original/389ac35208593325.png",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/114/443/602/067/941/568/original/389ac35208593325.png",
+          "avatar_description": "",
+          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/114/443/602/067/941/568/original/41357cfc44442d1f.png",
+          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/114/443/602/067/941/568/original/41357cfc44442d1f.png",
+          "header_description": "",
+          "followers_count": 226,
+          "following_count": 4,
+          "statuses_count": 11174,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "CyberSecurity paradise",
+              "value": "<a href=\"https://www.valtersit.com\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">valtersit.com</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T18:47:02.718+00:00"
+            },
+            {
+              "name": "YouTube",
+              "value": "<a href=\"http://youtube.com/@hugovalters\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">http://</span><span class=\"\">youtube.com/@hugovalters</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "X.com",
+              "value": "<a href=\"https://x.com/hugovalters\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">x.com/hugovalters</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "About ValtersIT.com",
+              "value": "<a href=\"https://www.valtersit.com/about/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">valtersit.com/about/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T18:47:03.175+00:00"
+            }
+          ]
+        },
+        "url": "https://mastodon.social/@hugovalters/117849037744538864",
+        "content": "<p>CVE-2026-90159 Linux kernel BPF bug: bpf_{g,s}etsockopt() allowed in cgroup UNIX getname hooks without socket lock, triggering sock_owned_by_me warning. CVSS 4.7. Patch available, update your kernels. <a href=\"https://mastodon.social/tags/CVE\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>CVE</span></a> <a href=\"https://mastodon.social/tags/Linux\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Linux</span></a> <a href=\"https://mastodon.social/tags/infosec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>infosec</span></a> <a href=\"https://www.valtersit.com/cve/CVE-2026-90159/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">valtersit.com/cve/CVE-2026-901</span><span class=\"invisible\">59/</span></a></p>",
+        "created_at": "2026-12-25T21:20:08.000Z"
+      }
+    ],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Disallow bpf_{g,s}etsockopt() in cgroup UNIX getname hooks\n\n_bpf_setsockopt() and _bpf_getsockopt() call sock_owned_by_me() for\nfull sockets, so these helpers expect the socket lock to be held.\n\nBPF_CGROUP_UNIX_GETPEERNAME and BPF_CGROUP_UNIX_GETSOCKNAME run BPF\nprograms without acquiring the socket lock. A program attached to\neither hook can therefore trigger the sock_owned_by_me() warning by\ncalling bpf_setsockopt() or bpf_getsockopt().\n\nDisallow bpf_setsockopt() and bpf_getsockopt() for CGROUP_UNIX_GETPEERNAME\nand CGROUP_UNIX_GETSOCKNAME.",
+    "repos": [],
+    "updated": "2026-10-19T09:19:05.900000",
+    "epss": 0.2
+  },
+  "CVE-2026-145459": {
+    "cvss3": 7.0,
+    "severity": "HIGH",
+    "epss_severity": "LOW",
+    "nuclei": null,
+    "posts": [
+      {
+        "account": {
+          "id": "114450246444709181",
+          "username": "cyberveille",
+          "acct": "cyberveille@mastobot.ping.moi",
+          "display_name": "CyberVeille.ch",
+          "locked": false,
+          "bot": true,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2025-05-04T00:00:00.000Z",
+          "note": "<p>\ud83d\udd0d Cyberveille | Veille cyber francophone \ud83c\udde8\ud83c\udded \ud83c\udf0d</p><p>\ud83d\udcc4 Actualit\u00e9s, analyses techniques et rapports infosec synth\u00e9tis\u00e9s et enrichis dans une approche d'analyse de la menace.</p><p>\ud83d\udccc S\u00e9lection compl\u00e9mentaire d\u2019articles et ressources provenant de la presse specialis\u00e9e francophone.</p><p>\ud83d\udce1 \u00c9galement disponible via RSS, pour int\u00e9grer Cyberveille \u00e0 vos outils de veille.</p><p>Un humain aux commandes, du houblon comme carburant, des bots Python dop\u00e9s aux LLM et Hugo sous le capot.</p>",
+          "url": "https://mastobot.ping.moi/@cyberveille",
+          "uri": "https://mastobot.ping.moi/users/cyberveille",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/114/450/246/444/709/181/original/b70e4721c91acfa2.png",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/114/450/246/444/709/181/original/b70e4721c91acfa2.png",
+          "avatar_description": "",
+          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/114/450/246/444/709/181/original/9d04cdbf514d2c77.png",
+          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/114/450/246/444/709/181/original/9d04cdbf514d2c77.png",
+          "header_description": "",
+          "followers_count": 135,
+          "following_count": 1,
+          "statuses_count": 7292,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "Projet",
+              "value": "<a href=\"https://cyberveille.ch/about/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">cyberveille.ch/about/</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Membre humain",
+              "value": "<span class=\"h-card\" translate=\"no\"><a href=\"https://infosec.exchange/@decio\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>decio@infosec.exchange</span></a></span>",
+              "verified_at": null
+            },
+            {
+              "name": "Curation articles via Lemmy",
+              "value": "<a href=\"https://infosec.pub/c/cyberveille\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">infosec.pub/c/cyberveille</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Flux RSS",
+              "value": "<a href=\"https://cyberveille.ch/index.xml\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">cyberveille.ch/index.xml</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ]
+        },
+        "url": "https://mastobot.ping.moi/@cyberveille/117848840990851879",
+        "content": "<p>\ud83d\udce2 Apple corrige la faille zero-day iOS CVE-2026-145459 exploit\u00e9e dans une attaque hautement cibl\u00e9e</p><p>\ud83d\udd13 Vuln\u00e9rabilit\u00e9 : L'extrait mentionne la faille CVE-2026-145459, un zero-day iOS pouvant conduire \u00e0 une ex\u00e9cution de code arbitraire. Apple l'a corrig\u00e9e (\u00ab resolves \u00bb). \ud83c\udfaf Attaque associ\u00e9e : La faille est li\u00e9e \u00e0 une attaque hautement cibl\u00e9e. Aucun acteur de la\u2026</p><p>\ud83d\udcd6 cyberveille : <a href=\"https://cyberveille.ch/posts/2026-12-25-apple-corrige-la-faille-zero-day-ios-cve-2026-145459-exploitee-dans-une-attaque-hautement-ciblee/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">cyberveille.ch/posts/2026-12-2</span><span class=\"invisible\">5-apple-corrige-la-faille-zero-day-ios-cve-2026-145459-exploitee-dans-une-attaque-hautement-ciblee/</span></a><br>\ud83c\udf10 source : <a href=\"https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">securityweek.com/apple-resolve</span><span class=\"invisible\">s-ios-zero-day-linked-to-highly-targeted-attack/</span></a><br>\ud83d\udfe1 v\u00e9rification factuelle moyenne<br><a href=\"https://mastobot.ping.moi/tags/Apple\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Apple</span></a> <a href=\"https://mastobot.ping.moi/tags/iOS\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>iOS</span></a> <a href=\"https://mastobot.ping.moi/tags/Cyberveille\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Cyberveille</span></a></p>",
+        "created_at": "2026-12-25T20:30:05.000Z"
+      },
+      {
+        "account": {
+          "id": "114453383346798631",
+          "username": "cyberveille",
+          "acct": "cyberveille@mastobot.ping.moi",
+          "display_name": "CyberVeille.ch",
+          "locked": false,
+          "bot": true,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2025-05-04T00:00:00.000Z",
+          "note": "<p>\ud83d\udd0d Cyberveille | Veille cyber francophone \ud83c\udde8\ud83c\udded \ud83c\udf0d</p><p>\ud83d\udcc4 Actualit\u00e9s, analyses techniques et rapports infosec synth\u00e9tis\u00e9s et enrichis dans une approche d'analyse de la menace.</p><p>\ud83d\udccc S\u00e9lection compl\u00e9mentaire d\u2019articles et ressources provenant de la presse specialis\u00e9e francophone.</p><p>\ud83d\udce1 \u00c9galement disponible via RSS, pour int\u00e9grer Cyberveille \u00e0 vos outils de veille.</p><p>Un humain aux commandes, du houblon comme carburant, des bots Python dop\u00e9s aux LLM et Hugo sous le capot.</p>",
+          "url": "https://mastobot.ping.moi/@cyberveille",
+          "uri": "https://mastobot.ping.moi/users/cyberveille",
+          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/114/453/383/346/798/631/original/fd5846a2e5da41ac.png",
+          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/114/453/383/346/798/631/original/fd5846a2e5da41ac.png",
+          "avatar_description": "",
+          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/114/453/383/346/798/631/original/94f32c8264832c93.png",
+          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/114/453/383/346/798/631/original/94f32c8264832c93.png",
+          "header_description": "",
+          "followers_count": 135,
+          "following_count": 1,
+          "statuses_count": 7293,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "Projet",
+              "value": "<a href=\"https://cyberveille.ch/about/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">cyberveille.ch/about/</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Membre humain",
+              "value": "<span class=\"h-card\" translate=\"no\"><a href=\"https://infosec.exchange/@decio\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>decio@infosec.exchange</span></a></span>",
+              "verified_at": null
+            },
+            {
+              "name": "Curation articles via Lemmy",
+              "value": "<a href=\"https://infosec.pub/c/cyberveille\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">infosec.pub/c/cyberveille</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Flux RSS",
+              "value": "<a href=\"https://cyberveille.ch/index.xml\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">cyberveille.ch/index.xml</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            }
+          ]
+        },
+        "url": "https://mastobot.ping.moi/@cyberveille/117848840990851879",
+        "content": "<p>\ud83d\udce2 Apple corrige la faille zero-day iOS CVE-2026-145459 exploit\u00e9e dans une attaque hautement cibl\u00e9e</p><p>\ud83d\udd13 Vuln\u00e9rabilit\u00e9 : L'extrait mentionne la faille CVE-2026-145459, un zero-day iOS pouvant conduire \u00e0 une ex\u00e9cution de code arbitraire. Apple l'a corrig\u00e9e (\u00ab resolves \u00bb). \ud83c\udfaf Attaque associ\u00e9e : La faille est li\u00e9e \u00e0 une attaque hautement cibl\u00e9e. Aucun acteur de la\u2026</p><p>\ud83d\udcd6 cyberveille : <a href=\"https://cyberveille.ch/posts/2026-12-25-apple-corrige-la-faille-zero-day-ios-cve-2026-145459-exploitee-dans-une-attaque-hautement-ciblee/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">cyberveille.ch/posts/2026-12-2</span><span class=\"invisible\">5-apple-corrige-la-faille-zero-day-ios-cve-2026-145459-exploitee-dans-une-attaque-hautement-ciblee/</span></a><br>\ud83c\udf10 source : <a href=\"https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">securityweek.com/apple-resolve</span><span class=\"invisible\">s-ios-zero-day-linked-to-highly-targeted-attack/</span></a><br>\ud83d\udfe1 v\u00e9rification factuelle moyenne<br><a href=\"https://mastobot.ping.moi/tags/Apple\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Apple</span></a> <a href=\"https://mastobot.ping.moi/tags/iOS\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>iOS</span></a> <a href=\"https://mastobot.ping.moi/tags/Cyberveille\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Cyberveille</span></a></p>",
+        "created_at": "2026-12-25T20:30:05.000Z"
+      },
+      {
+        "account": {
+          "id": "108213927209522911",
+          "username": "technews",
+          "acct": "technews@eicker.news",
+          "display_name": "tech news \u1cc7 eicker.news",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2021-10-06T00:00:00.000Z",
+          "note": "<p><a href=\"https://tech.eicker.news\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">tech.eicker.news</span><span class=\"invisible\"></span></a> \ud83d\udcf2 Your daily dose of tech news and media by <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@gerrit\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>gerrit</span></a></span> eicker\u00ae \ud83d\ude80 <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@3Dprint\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>3Dprint</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://defcon.social/@ai\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>ai</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.online/@agile\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>agile</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@arglasses\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>arglasses</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://universeodon.com/@china\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>china</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@crypto\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>crypto</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://ieji.de/@DAO\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>DAO</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@europe\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>europe</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@fedizen\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>fedizen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodonapp.uk/@india\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>india</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.world/@marketing\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>marketing</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@media\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>media</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@metaverse\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>metaverse</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://c.im/@nft\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>nft</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@remotework\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>remotework</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@robot\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>robot</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mas.to/@shop\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>shop</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mstdn.social/@shorts\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>shorts</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.vivaldi.net/@startups\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>startups</span></a></span> \ud83d\udc49 <a href=\"https://t.me/eickernews\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">t.me/eickernews</span><span class=\"invisible\"></span></a></p>",
+          "url": "https://eicker.news/@technews",
+          "uri": "https://eicker.news/users/technews",
+          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/108/213/927/209/522/911/original/9af55b0954fe1947.webp",
+          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/108/213/927/209/522/911/original/9af55b0954fe1947.webp",
+          "avatar_description": "",
+          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/108/213/927/209/522/911/original/bee0f5c93d76c974.png",
+          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/108/213/927/209/522/911/original/bee0f5c93d76c974.png",
+          "header_description": "",
+          "followers_count": 431,
+          "following_count": 54,
+          "statuses_count": 3928,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "eicker tech news",
+              "value": "<a href=\"https://tech.eicker.news\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">tech.eicker.news</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T06:54:19.852+00:00"
+            },
+            {
+              "name": "1TECH News",
+              "value": "<a href=\"https://1te.ch\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">1te.ch</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T06:54:20.026+00:00"
+            }
+          ]
+        },
+        "url": "https://eicker.news/@technews/117845620557630492",
+        "content": "<p><a href=\"https://eicker.news/tags/Apple\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Apple</span></a> released <a href=\"https://eicker.news/tags/iOS\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>iOS</span></a> and <a href=\"https://eicker.news/tags/iPadOS\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>iPadOS</span></a> updates addressing a <a href=\"https://eicker.news/tags/MobileBackup\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>MobileBackup</span></a> <a href=\"https://eicker.news/tags/zeroday\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>zeroday</span></a> (CVE-2026-145459) suspected in targeted attacks, a <a href=\"https://eicker.news/tags/WebKit\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>WebKit</span></a> <a href=\"https://eicker.news/tags/IPleak\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>IPleak</span></a> (CVE-2026-145443), and a <a href=\"https://eicker.news/tags/BoringSSL\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>BoringSSL</span></a> <a href=\"https://eicker.news/tags/certificateflaw\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>certificateflaw</span></a> (CVE-2026-114015). CISA mandated fixes for FCEB agencies by 25 December 2026. <a href=\"https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html?eicker.news\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">thehackernews.com/2026/12/appl</span><span class=\"invisible\">e-patches-iphone-zero-day.html?eicker.news</span></a> <a href=\"https://eicker.news/tags/tech\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>tech</span></a> <a href=\"https://eicker.news/tags/news\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>news</span></a> <a href=\"https://eicker.news/tags/ainews\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>ainews</span></a></p>",
+        "created_at": "2026-12-25T06:51:06.000Z"
+      }
+    ],
+    "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+    "repos": [
+      "https://github.com/acheong08/CVE-2026-145459",
+      "https://github.com/iCrazeiOS/MobileBackupFix",
+      "https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit"
+    ],
+    "updated": "2026-12-23T05:19:51.723000",
+    "epss": 1.8350000000000002
+  },
+  "CVE-2026-90162": {
+    "cvss3": 8.8,
+    "severity": "HIGH",
+    "epss_severity": "LOW",
+    "nuclei": null,
+    "posts": [
+      {
+        "account": {
+          "id": "114443602067941568",
+          "username": "hugovalters",
+          "acct": "hugovalters@mastodon.social",
+          "display_name": "Hugo | DevOps | Cybersecurity",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2025-05-01T00:00:00.000Z",
+          "note": "<p>Tech Lead &amp; DevSecOps. \ud83d\udee1\ufe0f Cybersecurity | \ud83d\udcbb IT Tutorials | \ud83c\udff4\u200d\u2620\ufe0f Ethical Hacking | \u2699\ufe0f Tech Reviews. Learn, secure, and explore cutting-edge IT solutions! \ud83d\udc47</p>",
+          "url": "https://mastodon.social/@hugovalters",
+          "uri": "https://mastodon.social/users/hugovalters",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/114/443/602/067/941/568/original/389ac35208593325.png",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/114/443/602/067/941/568/original/389ac35208593325.png",
+          "avatar_description": "",
+          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/114/443/602/067/941/568/original/41357cfc44442d1f.png",
+          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/114/443/602/067/941/568/original/41357cfc44442d1f.png",
+          "header_description": "",
+          "followers_count": 226,
+          "following_count": 4,
+          "statuses_count": 11174,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "CyberSecurity paradise",
+              "value": "<a href=\"https://www.valtersit.com\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">valtersit.com</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T18:47:02.718+00:00"
+            },
+            {
+              "name": "YouTube",
+              "value": "<a href=\"http://youtube.com/@hugovalters\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">http://</span><span class=\"\">youtube.com/@hugovalters</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "X.com",
+              "value": "<a href=\"https://x.com/hugovalters\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">x.com/hugovalters</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "About ValtersIT.com",
+              "value": "<a href=\"https://www.valtersit.com/about/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">valtersit.com/about/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T18:47:03.175+00:00"
+            }
+          ]
+        },
+        "url": "https://mastodon.social/@hugovalters/117848683477859906",
+        "content": "<p>CVE-2026-90162 (CVSS 8.8): Linux kernel ksmbd UAF/double-free race in smb2_lock() lock publishing. Patch still under review, so track vendor advisories closely. Details: <a href=\"https://mastodon.social/tags/CVE\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>CVE</span></a> <a href=\"https://mastodon.social/tags/Linux\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Linux</span></a> <a href=\"https://mastodon.social/tags/infosec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>infosec</span></a> <a href=\"https://www.valtersit.com/cve/CVE-2026-90162/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">valtersit.com/cve/CVE-2026-901</span><span class=\"invisible\">62/</span></a></p>",
+        "created_at": "2026-12-25T19:50:02.000Z"
+      },
+      {
+        "account": {
+          "id": "114443601340574741",
+          "username": "hugovalters",
+          "acct": "hugovalters@mastodon.social",
+          "display_name": "Hugo | DevOps | Cybersecurity",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2025-05-01T00:00:00.000Z",
+          "note": "<p>Tech Lead &amp; DevSecOps. \ud83d\udee1\ufe0f Cybersecurity | \ud83d\udcbb IT Tutorials | \ud83c\udff4\u200d\u2620\ufe0f Ethical Hacking | \u2699\ufe0f Tech Reviews. Learn, secure, and explore cutting-edge IT solutions! \ud83d\udc47</p>",
+          "url": "https://mastodon.social/@hugovalters",
+          "uri": "https://mastodon.social/users/hugovalters",
+          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/114/443/601/340/574/741/original/bf774d31505f3165.png",
+          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/114/443/601/340/574/741/original/bf774d31505f3165.png",
+          "avatar_description": "",
+          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/114/443/601/340/574/741/original/c8b02587ea87ba86.png",
+          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/114/443/601/340/574/741/original/c8b02587ea87ba86.png",
+          "header_description": "",
+          "followers_count": 226,
+          "following_count": 4,
+          "statuses_count": 11165,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": [
+            {
+              "name": "CyberSecurity paradise",
+              "value": "<a href=\"https://www.valtersit.com\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">valtersit.com</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T20:02:34.817+00:00"
+            },
+            {
+              "name": "YouTube",
+              "value": "<a href=\"http://youtube.com/@hugovalters\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">http://</span><span class=\"\">youtube.com/@hugovalters</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "X.com",
+              "value": "<a href=\"https://x.com/hugovalters\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">x.com/hugovalters</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "About ValtersIT.com",
+              "value": "<a href=\"https://www.valtersit.com/about/\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">valtersit.com/about/</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T20:02:35.221+00:00"
+            }
+          ]
+        },
+        "url": "https://mastodon.social/@hugovalters/117848683477859906",
+        "content": "<p>CVE-2026-90162 (CVSS 8.8): Linux kernel ksmbd UAF/double-free race in smb2_lock() lock publishing. Patch still under review, so track vendor advisories closely. Details: <a href=\"https://mastodon.social/tags/CVE\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>CVE</span></a> <a href=\"https://mastodon.social/tags/Linux\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Linux</span></a> <a href=\"https://mastodon.social/tags/infosec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>infosec</span></a> <a href=\"https://www.valtersit.com/cve/CVE-2026-90162/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">valtersit.com/cve/CVE-2026-901</span><span class=\"invisible\">62/</span></a></p>",
+        "created_at": "2026-12-25T19:50:02.000Z"
+      }
+    ],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nksmbd: defer publishing granted locks to prevent UAF/double-free race\n\nIn smb2_lock(), mid-batch granted locks are published to connection-wide\n(conn->lock_list) and file-wide (fp->lock_list) lists immediately upon\nvfs_lock_file() success, while also remaining tracked on the stack-local\nrollback_list.\n\nIf a subsequent element in the same SMB2_LOCK request array fails\nvalidation or execution, the thread jumps to out: and walks\nrollback_list to undo previously granted locks. However, because the\ngranted lock was already published to conn->lock_list, a concurrent\nUNLOCK request on the same connection can find the lock object and\nkfree() it before the rollback loop executes.\n\nWhen the granting thread subsequently walks rollback_list, it\ndereferences and frees the already-freed ksmbd_lock structure, resulting\nin a Use-After-Free and Double-Free (on both ksmbd_lock and struct\nfile_lock).\n\nFix this by deferring the publication of granted locks to\nconn->lock_list and fp->lock_list until after the entire array of lock\nelements has been processed without error. Mid-batch grants remain\ntracked exclusively on the request-local rollback_list until the whole\nbatch succeeds, eliminating the race window.",
+    "repos": [],
+    "updated": "2026-10-30T13:20:44.490000",
+    "epss": 0.721
+  },
   "CVE-2026-142748": {
     "cvss3": 9.8,
     "severity": "CRITICAL",
@@ -28,7 +977,7 @@
           "header_description": "",
           "followers_count": 135,
           "following_count": 1,
-          "statuses_count": 7289,
+          "statuses_count": 7292,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -115,106 +1064,106 @@
     ],
     "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
     "repos": [
-      "https://github.com/shivabalaj/CVE-2026-142748",
-      "https://github.com/kayabaguette/cve-2026-142748",
-      "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748",
-      "https://github.com/xilzsec/NemesllS_CVE-2026-142748-POC",
-      "https://github.com/Cobrastrike62/CVE-2026-142748-NemesIIS",
-      "https://github.com/dr34mhacks/NemesIIS-CVE-2026-142748-POC",
-      "https://github.com/soufianetahiri/iis2bleed-nemesiis-iocs",
-      "https://github.com/SilentSnowfall/CVE-2026-142748",
-      "https://github.com/Lulztigre/nemesiis-CVE-2026-142748",
-      "https://github.com/CoreUpdate-com/CVE-2026-142748-selfassessment",
-      "https://github.com/ynsmroztas/IISniper",
-      "https://github.com/R2600G/iis-dotnet-patch-verify",
-      "https://github.com/emnsec/emn-iis-threat-scanner",
-      "https://github.com/ashrafzaryouh/CVE-2026-142748",
-      "https://github.com/Ramikan/Nemesiis-exploit-code",
-      "https://github.com/Cytadel-Cyber/nemesiis-checker",
-      "https://github.com/Scorp10N/nemesiis-iis2bleed",
-      "https://github.com/monzaviman/CVE-2026-142748",
-      "https://github.com/sardine-web/nemesiis-CVE-2026-142748",
-      "https://github.com/sam1101-sys/CVE-2026-142748",
-      "https://github.com/sweetpotatohack/CVE-2026-142748",
-      "https://github.com/offseq/nemesiis-check",
-      "https://github.com/thiagosmith/CVE-2026-142748",
-      "https://github.com/0xh7ml/CVE-2026-142748",
-      "https://github.com/arnsec/CVE-2026-142748",
-      "https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
-      "https://github.com/mr-r3b00t/CVE-2026-142748",
-      "https://github.com/CaptainAI-Labs/CVE-2026-142748-public",
-      "https://github.com/DesireSec/CVE-2026-142748-NemesIIS",
-      "https://github.com/0xgh057r3c0n/CVE-2026-142748",
-      "https://github.com/Ta0ing/EMN_NemesIIS",
-      "https://github.com/0xSebin/NemesIIS-PowerShell",
-      "https://github.com/dexteon/CVE-2026-142748-poc",
-      "https://github.com/JustDanz/CVE-2026-142748",
-      "https://github.com/corelight/cve-2026-142748",
-      "https://github.com/NCBrady/NemesIIS",
-      "https://github.com/AustinTechnology/nemesiis-fleet-check",
-      "https://github.com/godylockz/CVE-2026-142748",
-      "https://github.com/aymenoppa/CVE-2026-142748",
-      "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
-      "https://github.com/dinosn/CVE-2026-142748-htb-lab",
-      "https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper",
-      "https://github.com/Secragon/iis2bleed-radar",
-      "https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
-      "https://github.com/RetroHoboSpot/Audit-CVE-2026-142748",
-      "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-      "https://github.com/Rex50527/CVE-2026-142748",
-      "https://github.com/Salehswt/Hunt-NemesIISBleedPass",
-      "https://github.com/r0otsec/nemesiis-poc",
-      "https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit",
-      "https://github.com/0x45dd/CVE-2026-142748",
-      "https://github.com/Jacked-cpu/NemesIIS",
-      "https://github.com/HackSpeak/CVE-2026-142748",
-      "https://github.com/BlackHatExploitation/Sploitus-CVE-2026-142748",
-      "https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix",
-      "https://github.com/lubansec/CVE-2026-142748_CVE-2026-105519_GUI",
-      "https://github.com/Masriyan/CVE-2026-142748",
-      "https://github.com/Sachinart/CVE-2026-142748",
-      "https://github.com/pap4yo/NemesIIS-POC",
-      "https://github.com/Xeyalm/NemesIIS-CVE-2026-142748",
-      "https://github.com/dinosn/CVE-2026-142748",
-      "https://github.com/hazartaspinar/IIS-Exploit-Pack",
-      "https://github.com/owais2003/iishell-CVE-2026-142748",
-      "https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
-      "https://github.com/pseudosu/nemesiis-iocs",
-      "https://github.com/mverschu/CVE-2026-142748",
-      "https://github.com/capyplivl/CVE-2026-142748-NemesIIS-revshell",
-      "https://github.com/BlackHatExploitation/Exploit-For-CVE-2026-142748",
-      "https://github.com/bdziyi/CVE-2026-142748",
-      "https://github.com/cssxn/CVE-2026-142748",
-      "https://github.com/owencherry/NemesIIS-Shield",
-      "https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748",
-      "https://github.com/axoncs/IIS2heal",
-      "https://github.com/hasankokk/NemesIISGuard",
-      "https://github.com/q99266/nemesiis-poc",
-      "https://github.com/Hann1bl3L3ct3r/NemesIIS",
-      "https://github.com/SwiftSecur/CVE-2026-142748",
-      "https://github.com/grisutheguru/nemesiis-iocs",
-      "https://github.com/stevenyu113228/nemesiis-cve-2026-142748",
-      "https://github.com/Pandora401/CVE-2026-142748",
-      "https://github.com/lxdwnpiper/CVE-2026-142748-IIS-RCE",
       "https://github.com/gam4er/NemesIIS-CVE-2026-142748",
-      "https://github.com/materaj2/CVE-2026-142748-scanner",
-      "https://github.com/Khatim-Aly/nemesIIS-poc",
-      "https://github.com/lubansec/CVE-2026-142748_GUI",
-      "https://github.com/oflavioc/nemesiis-cve-2026-142748",
-      "https://github.com/dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025",
-      "https://github.com/0xG10D/CVE-2026-142748",
-      "https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
-      "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-      "https://github.com/luizviana/iis2shell",
-      "https://github.com/13337356453/CVE-2026-142748",
-      "https://github.com/K3ysTr0K3R/CVE-2026-142748",
-      "https://github.com/valystrum/Valystrum-NemesIIS-Hunt",
-      "https://github.com/0x0asif/CVE-2026-142748",
+      "https://github.com/xilzsec/NemesllS_CVE-2026-142748-POC",
+      "https://github.com/cicinauramaya/NemesIIS-Mitigation",
       "https://github.com/owencherry/CVE-2026-142748-Defender",
+      "https://github.com/NCBrady/NemesIIS",
+      "https://github.com/godylockz/CVE-2026-142748",
+      "https://github.com/SwiftSecur/CVE-2026-142748",
+      "https://github.com/dexteon/CVE-2026-142748-poc",
+      "https://github.com/Ramikan/Nemesiis-exploit-code",
+      "https://github.com/ynsmroztas/IISniper",
+      "https://github.com/K3ysTr0K3R/CVE-2026-142748",
+      "https://github.com/RetroHoboSpot/Audit-CVE-2026-142748",
+      "https://github.com/lubansec/CVE-2026-142748_CVE-2026-105519_GUI",
+      "https://github.com/owencherry/NemesIIS-Shield",
+      "https://github.com/Cobrastrike62/CVE-2026-142748-NemesIIS",
+      "https://github.com/axoncs/IIS2heal",
+      "https://github.com/Secragon/iis2bleed-radar",
+      "https://github.com/hazartaspinar/IIS-Exploit-Pack",
+      "https://github.com/q99266/nemesiis-poc",
+      "https://github.com/BlackHatExploitation/Exploit-For-CVE-2026-142748",
+      "https://github.com/0x45dd/CVE-2026-142748",
+      "https://github.com/0xh7ml/CVE-2026-142748",
+      "https://github.com/mr-r3b00t/CVE-2026-142748",
+      "https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
+      "https://github.com/BlackHatExploitation/Sploitus-CVE-2026-142748",
+      "https://github.com/ashrafzaryouh/CVE-2026-142748",
+      "https://github.com/SilentSnowfall/CVE-2026-142748",
+      "https://github.com/luizviana/iis2shell",
+      "https://github.com/cleverg0d/NemesIIS-CVE-2026-142748",
+      "https://github.com/DesireSec/CVE-2026-142748-NemesIIS",
+      "https://github.com/13337356453/CVE-2026-142748",
+      "https://github.com/0xSebin/NemesIIS-PowerShell",
+      "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
+      "https://github.com/dinosn/CVE-2026-142748",
+      "https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
+      "https://github.com/offseq/nemesiis-check",
+      "https://github.com/SimsekBerk/CVE-2026-142748-NemesIIS-Scanner",
+      "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
+      "https://github.com/Rex50527/CVE-2026-142748",
+      "https://github.com/pap4yo/NemesIIS-POC",
+      "https://github.com/dnobori/dn_eolpatch_261210_buag84_nemesiis_guard_win2008_to_win2025",
+      "https://github.com/sardine-web/nemesiis-CVE-2026-142748",
+      "https://github.com/lxdwnpiper/CVE-2026-142748-IIS-RCE",
+      "https://github.com/r0otsec/nemesiis-poc",
+      "https://github.com/valystrum/Valystrum-NemesIIS-Hunt",
+      "https://github.com/Masriyan/CVE-2026-142748",
+      "https://github.com/Hann1bl3L3ct3r/NemesIIS",
+      "https://github.com/Ta0ing/EMN_NemesIIS",
+      "https://github.com/AustinTechnology/nemesiis-fleet-check",
+      "https://github.com/corelight/cve-2026-142748",
+      "https://github.com/hasankokk/NemesIISGuard",
+      "https://github.com/sweetpotatohack/CVE-2026-142748",
+      "https://github.com/materaj2/CVE-2026-142748-scanner",
+      "https://github.com/0x0asif/CVE-2026-142748",
+      "https://github.com/emnsec/emn-iis-threat-scanner",
+      "https://github.com/capyplivl/CVE-2026-142748-NemesIIS-revshell",
+      "https://github.com/Jacked-cpu/NemesIIS",
+      "https://github.com/YuzuSa1t/NemesIIS-CVE-2026-142748-exploit-GUI",
+      "https://github.com/0xgh057r3c0n/CVE-2026-142748",
+      "https://github.com/sam1101-sys/CVE-2026-142748",
+      "https://github.com/lubansec/CVE-2026-142748_GUI",
       "https://github.com/K3ysTr0K3R/NemesIIS-Scanner",
+      "https://github.com/CoreUpdate-com/CVE-2026-142748-selfassessment",
+      "https://github.com/dr34mhacks/NemesIIS-CVE-2026-142748-POC",
+      "https://github.com/monzaviman/CVE-2026-142748",
+      "https://github.com/CaptainAI-Labs/CVE-2026-142748-public",
+      "https://github.com/kayabaguette/cve-2026-142748",
+      "https://github.com/mverschu/CVE-2026-142748",
+      "https://github.com/marcusvinisantos/CVE-2026-142748-NemesIIS-Exploit",
+      "https://github.com/l3tchupkt/NemesIIS-CVE-2026-142748",
+      "https://github.com/Xeyalm/NemesIIS-CVE-2026-142748",
+      "https://github.com/thiagosmith/CVE-2026-142748",
       "https://github.com/nemo1991/CVE-2026-142748",
+      "https://github.com/Continuum-AI-Corp/NemesIIS-CVE-2026-142748-Technical-White-Paper",
+      "https://github.com/soufianetahiri/iis2bleed-nemesiis-iocs",
+      "https://github.com/aymenoppa/CVE-2026-142748",
+      "https://github.com/bdziyi/CVE-2026-142748",
+      "https://github.com/HackSpeak/CVE-2026-142748",
+      "https://github.com/dinosn/CVE-2026-142748-htb-lab",
+      "https://github.com/grisutheguru/nemesiis-iocs",
+      "https://github.com/owais2003/iishell-CVE-2026-142748",
+      "https://github.com/mainaamos/CVE-2026-142748",
+      "https://github.com/JustDanz/CVE-2026-142748",
       "https://github.com/amartinsec/CVE-2026-142748-NemesIIS-POC",
-      "https://github.com/mainaamos/CVE-2026-142748"
+      "https://github.com/R2600G/iis-dotnet-patch-verify",
+      "https://github.com/cuiwenyuan/DotNet.NemesIIS.Hot.Fix",
+      "https://github.com/Sachinart/CVE-2026-142748",
+      "https://github.com/Pandora401/CVE-2026-142748",
+      "https://github.com/Cytadel-Cyber/nemesiis-checker",
+      "https://github.com/cssxn/CVE-2026-142748",
+      "https://github.com/Lulztigre/nemesiis-CVE-2026-142748",
+      "https://github.com/pseudosu/nemesiis-iocs",
+      "https://github.com/Salehswt/Hunt-NemesIISBleedPass",
+      "https://github.com/0xG10D/CVE-2026-142748",
+      "https://github.com/shivabalaj/CVE-2026-142748",
+      "https://github.com/oflavioc/nemesiis-cve-2026-142748",
+      "https://github.com/Khatim-Aly/nemesIIS-poc",
+      "https://github.com/arnsec/CVE-2026-142748",
+      "https://github.com/stevenyu113228/nemesiis-cve-2026-142748",
+      "https://github.com/Scorp10N/nemesiis-iis2bleed"
     ],
     "updated": "2026-12-17T19:26:10.353000",
     "epss": 99.83999999999999
@@ -246,7 +1195,7 @@
           "header": "https://media.infosec.exchange/infosec.exchange/accounts/headers/109/286/695/100/533/910/original/739101eeb627c163.jpg",
           "header_static": "https://media.infosec.exchange/infosec.exchange/accounts/headers/109/286/695/100/533/910/original/739101eeb627c163.jpg",
           "header_description": "",
-          "followers_count": 2914,
+          "followers_count": 2913,
           "following_count": 78,
           "statuses_count": 7675,
           "last_status_at": "2026-12-25",
@@ -338,11 +1287,11 @@
     ],
     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\ninet: reject unhashed sockets during established lookups\n\nTCP established ehash lookups are lockless. The socket caches involved\nuse SLAB_TYPESAFE_BY_RCU, so memory can be reused before an RCU reader\nthat retained its old address has finished.\n\nAfter a tuple match, __inet_lookup_established() and\n__inet6_lookup_established() acquire a reference and repeat the tuple\ncheck. They do not check whether the new object is hashed. If the\naddress is reused for a socket with the same tuple, the lookup can\nacquire a reference to the new object and return it while its nulls node\nis unhashed.\n\nA PoC that drives reuse with a SYN cookie request socket reproduced the\ncrash. The new request socket is unhashed and has a NULL rsk_listener.\nA lookup that had loaded the address of the old request socket acquired\nthe reference published by tcp_get_cookie_sock() and returned the new\nobject. tcp_v4_rcv() then read sk_state through the NULL listener.\n\nThe resulting crash was:\n\n  BUG: kernel NULL pointer dereference, address: 0000000000000012\n  #PF: supervisor read access in kernel mode\n  #PF: error_code(0x0000) - not-present page\n  ...\n  Oops: Oops: 0000 [#1] SMP NOPTI\n  CPU: 4 UID: 0 PID: 0 Comm: swapper/4 Not tainted 7.3.0-00591-g0e135910deec #1 PREEMPT(lazy)\n  ...\n  RIP: 0010:tcp_v4_rcv+0x44e/0x1280\n  ...\n  R10: 0000000000000001 R11: 00000000024ca8c0 R12: 0000000000000000\n  ...\n  CR2: 0000000000000012 CR3: 0000000103d50004 CR4: 0000000000770ef0\n  ...\n  Call Trace:\n   <IRQ>\n   ? raw_local_deliver+0xae/0x240\n   ip_protocol_deliver_rcu+0x2d/0x180\n   ip_local_deliver_finish+0x84/0x100\n   ip_sublist_rcv_finish+0x5f/0x70\n   ip_sublist_rcv+0x12a/0x1d0\n   ip_list_rcv+0xfd/0x130\n   __netif_receive_skb_list_core+0x223/0x250\n   netif_receive_skb_list_internal+0x1d2/0x2c0\n   ? try_fill_recv+0x39/0x7b0\n   napi_complete_done+0x74/0x170\n   virtnet_poll+0x445/0x600\n   __napi_poll+0x27/0x1e0\n   net_rx_action+0x2fe/0x3b0\n   handle_softirqs+0xc2/0x2c0\n   __irq_exit_rcu+0x74/0xd0\n   common_interrupt+0x7f/0x90\n   </IRQ>\n  ...\n  Kernel panic - not syncing: Fatal exception in interrupt\n\nAfter taking a reference, check whether the nulls node is unhashed in\nboth IPv4 and IPv6 established lookups. If it is unhashed or the tuple\nno longer matches, drop the reference and restart the lookup.\n\nLookups racing with the TIME_WAIT hashdance, or with a request being\nreplaced by its child, now restart and find the new socket instead of\nreturning the old one.\n\nRequest sockets that were never inserted into ehash can have a nonzero\nrefcount, and a stale lookup can hold a transient reference. Therefore,\nwhen SYN cookie, Fast Open, and request migration paths fail after\nsetting a nonzero refcount, release the references held by those paths\nwith reqsk_put() instead of freeing the request directly.",
     "repos": [
-      "https://github.com/mustafasaydam/CVE-2026-99288---NoisyTCP-Exploit",
       "https://github.com/re4/noisytcp-poc",
-      "https://github.com/donxud/NoisyTCP-Blue-Team-Playbook",
+      "https://github.com/mustafasaydam/CVE-2026-99288---NoisyTCP-Exploit",
+      "https://github.com/h0rn3t/noisytcp-lab",
       "https://github.com/tal7aouy/NoisyTCP",
-      "https://github.com/h0rn3t/noisytcp-lab"
+      "https://github.com/donxud/NoisyTCP-Blue-Team-Playbook"
     ],
     "updated": "2026-11-23T08:17:33.490000",
     "epss": 0.716
@@ -376,7 +1325,7 @@
           "header_description": "",
           "followers_count": 226,
           "following_count": 4,
-          "statuses_count": 11161,
+          "statuses_count": 11174,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -513,7 +1462,7 @@
           "header_description": "",
           "followers_count": 135,
           "following_count": 1,
-          "statuses_count": 7289,
+          "statuses_count": 7292,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -575,9 +1524,9 @@
           "header": "https://infosec.exchange/headers/original/missing.png",
           "header_static": "https://infosec.exchange/headers/original/missing.png",
           "header_description": "",
-          "followers_count": 16,
+          "followers_count": 17,
           "following_count": 83,
-          "statuses_count": 132,
+          "statuses_count": 131,
           "last_status_at": "2026-12-25",
           "hide_collections": true,
           "show_media": true,
@@ -757,7 +1706,7 @@
           "header_description": "",
           "followers_count": 431,
           "following_count": 54,
-          "statuses_count": 3927,
+          "statuses_count": 3928,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -883,25 +1832,25 @@
     ],
     "description": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
     "repos": [
-      "https://github.com/Reukix/Reloc2",
-      "https://github.com/Officeyutong/cve-2026-114015-fix",
-      "https://github.com/acheong08/CVE-2026-114015",
       "https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge",
       "https://github.com/xiki45/airdrop-ios-cve-2026-114015",
-      "https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork",
-      "https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap",
-      "https://github.com/huami1314/mloc",
-      "https://github.com/AGame43/luci-app-mitmproxy",
-      "https://github.com/123xiao/cve-2026-114015-hotspot",
-      "https://github.com/Mr-xn/mitmcap-CVE-2026-114015",
-      "https://github.com/Reukix/mitmhub",
-      "https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap",
-      "https://github.com/Conan924/BoringLoc",
-      "https://github.com/Victor-Tau/cve-2026-114015-x-app-report",
+      "https://github.com/Reukix/Reloc2",
+      "https://github.com/Officeyutong/cve-2026-114015-fix",
       "https://github.com/0x24a/boringfail-checker",
-      "https://github.com/taisuii/cve-2026-114015-capture",
+      "https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap",
+      "https://github.com/acheong08/CVE-2026-114015",
       "https://github.com/iCrazeiOS/BoringSSLCertFix",
-      "https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm"
+      "https://github.com/hackersden09/CVE-2026-114015-openwrt-mitmcap",
+      "https://github.com/AGame43/luci-app-mitmproxy",
+      "https://github.com/Reukix/mitmhub",
+      "https://github.com/Victor-Tau/cve-2026-114015-x-app-report",
+      "https://github.com/123xiao/cve-2026-114015-hotspot",
+      "https://github.com/Conan924/BoringLoc",
+      "https://github.com/taisuii/cve-2026-114015-capture",
+      "https://github.com/huami1314/mloc",
+      "https://github.com/stevenyu113228/cve-2026-114015-unifi-mitm",
+      "https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork",
+      "https://github.com/Mr-xn/mitmcap-CVE-2026-114015"
     ],
     "updated": "2026-12-22T10:18:00.793000",
     "epss": 1.1320000000000001
@@ -935,7 +1884,7 @@
           "header_description": "",
           "followers_count": 226,
           "following_count": 4,
-          "statuses_count": 11161,
+          "statuses_count": 11174,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -982,61 +1931,6 @@
     "updated": "2026-10-30T13:20:43.603000",
     "epss": 0.219
   },
-  "CVE-2026-159562": {
-    "cvss3": 9.9,
-    "severity": "CRITICAL",
-    "epss_severity": "LOW",
-    "nuclei": null,
-    "posts": [
-      {
-        "account": {
-          "id": "115856061849229165",
-          "username": "cvedatabase",
-          "acct": "cvedatabase@techhub.social",
-          "display_name": "CVEDatabase.com",
-          "locked": false,
-          "bot": false,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2026-01-06T00:00:00.000Z",
-          "note": "<p><a href=\"https://www.cvedatabase.com\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">cvedatabase.com</span><span class=\"invisible\"></span></a></p><p>Search CVE Vulnerabilities with AI-Powered Remediation Guidance</p>",
-          "url": "https://techhub.social/@cvedatabase",
-          "uri": "https://techhub.social/ap/users/115850727566208185",
-          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/115/856/061/849/229/165/original/3c260258a816e5c1.jpeg",
-          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/115/856/061/849/229/165/original/3c260258a816e5c1.jpeg",
-          "avatar_description": "",
-          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/115/856/061/849/229/165/original/e9c95ceca09212ad.png",
-          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/115/856/061/849/229/165/original/e9c95ceca09212ad.png",
-          "header_description": "",
-          "followers_count": 33,
-          "following_count": 10,
-          "statuses_count": 895,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "public"
-            ],
-            "manual": [],
-            "current_user": "automatic"
-          },
-          "emojis": [],
-          "fields": []
-        },
-        "url": "https://techhub.social/@cvedatabase/117847897367937940",
-        "content": "<p>Trending: CVE-2026-159640 for dokploy, CVE-2026-159564 and CVE-2026-159562 for argo-cd each have CVSS 3.1 score 9.9. CVE-2026-128955 for System Update has CVSS 3.1 score 9.8. Check your inventory and consult vendor guidance for each record.</p><p><a href=\"https://cvedatabase.com\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">cvedatabase.com</span><span class=\"invisible\"></span></a></p>",
-        "created_at": "2026-12-25T16:30:07.000Z"
-      }
-    ],
-    "description": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. An attacker who can push to a tracked repository can symlink kustomization.yaml, the Helm dependency marker, or hydrated output files into .git to overwrite HEAD, so a committed Git configuration runs arbitrary commands as the server user on the next fetch.",
-    "repos": [],
-    "updated": "2026-12-24T21:18:05.800000",
-    "epss": 0.58
-  },
   "CVE-2026-128955": {
     "cvss3": 9.8,
     "severity": "CRITICAL",
@@ -1066,7 +1960,7 @@
           "header_description": "",
           "followers_count": 33,
           "following_count": 10,
-          "statuses_count": 895,
+          "statuses_count": 896,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -1091,6 +1985,116 @@
     "repos": [],
     "updated": "2026-12-24T14:19:33.940000",
     "epss": 0.677
+  },
+  "CVE-2026-159562": {
+    "cvss3": 9.9,
+    "severity": "CRITICAL",
+    "epss_severity": "LOW",
+    "nuclei": null,
+    "posts": [
+      {
+        "account": {
+          "id": "115856061849229165",
+          "username": "cvedatabase",
+          "acct": "cvedatabase@techhub.social",
+          "display_name": "CVEDatabase.com",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2026-01-06T00:00:00.000Z",
+          "note": "<p><a href=\"https://www.cvedatabase.com\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">cvedatabase.com</span><span class=\"invisible\"></span></a></p><p>Search CVE Vulnerabilities with AI-Powered Remediation Guidance</p>",
+          "url": "https://techhub.social/@cvedatabase",
+          "uri": "https://techhub.social/ap/users/115850727566208185",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/115/856/061/849/229/165/original/3c260258a816e5c1.jpeg",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/115/856/061/849/229/165/original/3c260258a816e5c1.jpeg",
+          "avatar_description": "",
+          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/115/856/061/849/229/165/original/e9c95ceca09212ad.png",
+          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/115/856/061/849/229/165/original/e9c95ceca09212ad.png",
+          "header_description": "",
+          "followers_count": 33,
+          "following_count": 10,
+          "statuses_count": 896,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": []
+        },
+        "url": "https://techhub.social/@cvedatabase/117847897367937940",
+        "content": "<p>Trending: CVE-2026-159640 for dokploy, CVE-2026-159564 and CVE-2026-159562 for argo-cd each have CVSS 3.1 score 9.9. CVE-2026-128955 for System Update has CVSS 3.1 score 9.8. Check your inventory and consult vendor guidance for each record.</p><p><a href=\"https://cvedatabase.com\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">cvedatabase.com</span><span class=\"invisible\"></span></a></p>",
+        "created_at": "2026-12-25T16:30:07.000Z"
+      }
+    ],
+    "description": "Argo CD 1.8.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 lets the repo-server, and the commit-server when the Source Hydrator is enabled, follow committed symbolic links into their clone's .git directory because the symlink check does not reject links into .git. An attacker who can push to a tracked repository can symlink kustomization.yaml, the Helm dependency marker, or hydrated output files into .git to overwrite HEAD, so a committed Git configuration runs arbitrary commands as the server user on the next fetch.",
+    "repos": [],
+    "updated": "2026-12-24T21:30:59",
+    "epss": 0.58
+  },
+  "CVE-2026-159564": {
+    "cvss3": 9.9,
+    "severity": "CRITICAL",
+    "epss_severity": "LOW",
+    "nuclei": null,
+    "posts": [
+      {
+        "account": {
+          "id": "115856061849229165",
+          "username": "cvedatabase",
+          "acct": "cvedatabase@techhub.social",
+          "display_name": "CVEDatabase.com",
+          "locked": false,
+          "bot": false,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2026-01-06T00:00:00.000Z",
+          "note": "<p><a href=\"https://www.cvedatabase.com\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">cvedatabase.com</span><span class=\"invisible\"></span></a></p><p>Search CVE Vulnerabilities with AI-Powered Remediation Guidance</p>",
+          "url": "https://techhub.social/@cvedatabase",
+          "uri": "https://techhub.social/ap/users/115850727566208185",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/115/856/061/849/229/165/original/3c260258a816e5c1.jpeg",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/115/856/061/849/229/165/original/3c260258a816e5c1.jpeg",
+          "avatar_description": "",
+          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/115/856/061/849/229/165/original/e9c95ceca09212ad.png",
+          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/115/856/061/849/229/165/original/e9c95ceca09212ad.png",
+          "header_description": "",
+          "followers_count": 33,
+          "following_count": 10,
+          "statuses_count": 896,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [],
+          "fields": []
+        },
+        "url": "https://techhub.social/@cvedatabase/117847897367937940",
+        "content": "<p>Trending: CVE-2026-159640 for dokploy, CVE-2026-159564 and CVE-2026-159562 for argo-cd each have CVSS 3.1 score 9.9. CVE-2026-128955 for System Update has CVSS 3.1 score 9.8. Check your inventory and consult vendor guidance for each record.</p><p><a href=\"https://cvedatabase.com\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">cvedatabase.com</span><span class=\"invisible\"></span></a></p>",
+        "created_at": "2026-12-25T16:30:07.000Z"
+      }
+    ],
+    "description": "Argo CD from 2.1.0 before 3.4.19, 3.5.13, and 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a Kustomization through GetManifestsWithFiles setting releaseName to --post-renderer=/bin/sh, piping attacker-controlled rendered YAML to the shell to expose repository contents and credentials.",
+    "repos": [],
+    "updated": "2026-12-24T21:31:03",
+    "epss": 0.709
   },
   "CVE-2026-159640": {
     "cvss3": 9.9,
@@ -1121,7 +2125,7 @@
           "header_description": "",
           "followers_count": 33,
           "following_count": 10,
-          "statuses_count": 895,
+          "statuses_count": 896,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -1198,415 +2202,14 @@
     ],
     "description": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.",
     "repos": [
-      "https://github.com/superslop/CVE-2026-159640",
-      "https://github.com/googlesky/CVE-2026-159640"
+      "https://github.com/googlesky/CVE-2026-159640",
+      "https://github.com/superslop/CVE-2026-159640"
     ],
-    "updated": "2026-12-25T03:18:14.900000",
+    "updated": "2026-12-25T03:30:47",
     "epss": 3.056
   },
-  "CVE-2026-159564": {
-    "cvss3": 9.9,
-    "severity": "CRITICAL",
-    "epss_severity": "LOW",
-    "nuclei": null,
-    "posts": [
-      {
-        "account": {
-          "id": "115856061849229165",
-          "username": "cvedatabase",
-          "acct": "cvedatabase@techhub.social",
-          "display_name": "CVEDatabase.com",
-          "locked": false,
-          "bot": false,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2026-01-06T00:00:00.000Z",
-          "note": "<p><a href=\"https://www.cvedatabase.com\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">cvedatabase.com</span><span class=\"invisible\"></span></a></p><p>Search CVE Vulnerabilities with AI-Powered Remediation Guidance</p>",
-          "url": "https://techhub.social/@cvedatabase",
-          "uri": "https://techhub.social/ap/users/115850727566208185",
-          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/115/856/061/849/229/165/original/3c260258a816e5c1.jpeg",
-          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/115/856/061/849/229/165/original/3c260258a816e5c1.jpeg",
-          "avatar_description": "",
-          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/115/856/061/849/229/165/original/e9c95ceca09212ad.png",
-          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/115/856/061/849/229/165/original/e9c95ceca09212ad.png",
-          "header_description": "",
-          "followers_count": 33,
-          "following_count": 10,
-          "statuses_count": 895,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "public"
-            ],
-            "manual": [],
-            "current_user": "automatic"
-          },
-          "emojis": [],
-          "fields": []
-        },
-        "url": "https://techhub.social/@cvedatabase/117847897367937940",
-        "content": "<p>Trending: CVE-2026-159640 for dokploy, CVE-2026-159564 and CVE-2026-159562 for argo-cd each have CVSS 3.1 score 9.9. CVE-2026-128955 for System Update has CVSS 3.1 score 9.8. Check your inventory and consult vendor guidance for each record.</p><p><a href=\"https://cvedatabase.com\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">cvedatabase.com</span><span class=\"invisible\"></span></a></p>",
-        "created_at": "2026-12-25T16:30:07.000Z"
-      }
-    ],
-    "description": "Argo CD 2.1.0 before 3.4.19, 3.5.0 before 3.5.13, and 3.6.0 before 3.6.7 contains an argument injection vulnerability that allows authenticated users with applications,get permission to execute commands in repo-server via a Kustomize helmCharts releaseName. Attackers can upload a Kustomization through GetManifestsWithFiles setting releaseName to --post-renderer=/bin/sh, piping attacker-controlled rendered YAML to the shell to expose repository contents and credentials.",
-    "repos": [],
-    "updated": "2026-12-25T12:19:40.137000",
-    "epss": 0.709
-  },
-  "CVE-2026-159651": {
-    "cvss3": 7.0,
-    "severity": "HIGH",
-    "epss_severity": "LOW",
-    "nuclei": null,
-    "posts": [
-      {
-        "account": {
-          "id": "109303496624982573",
-          "username": "Roundtrip",
-          "acct": "Roundtrip@federate.social",
-          "display_name": "Greg Lloyd",
-          "locked": false,
-          "bot": false,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2022-11-04T00:00:00.000Z",
-          "note": "<p>Old hypertext hand. President and co-founder Traction Software Inc \u2022 Electronic Book Technologies (EBT) \u2022 Mentor Graphics/Context \u2022 Ship Analytics \u2022 US Naval Research Lab \u2022 Safeguard System Office US Army (while drafted) \u2022 CS &amp; Physics, Brown University \u2028\u2028\u201cEverything is deeply intertwingled\u201d \u2015 Ted Nelson \u2028\u20281969 Hypertext Editing System photo by Greg Lloyd</p><p>Pixel Portrait by The Iconfactory</p>",
-          "url": "https://federate.social/@Roundtrip",
-          "uri": "https://federate.social/users/Roundtrip",
-          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/109/303/496/624/982/573/original/1afbf464d96fff46.jpeg",
-          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/109/303/496/624/982/573/original/1afbf464d96fff46.jpeg",
-          "avatar_description": "",
-          "header": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/109/303/496/624/982/573/original/c7ff01cdcff2ac7f.jpeg",
-          "header_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/headers/109/303/496/624/982/573/original/c7ff01cdcff2ac7f.jpeg",
-          "header_description": "",
-          "followers_count": 448,
-          "following_count": 716,
-          "statuses_count": 8287,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "public"
-            ],
-            "manual": [],
-            "current_user": "automatic"
-          },
-          "emojis": [],
-          "fields": [
-            {
-              "name": "grl Bio",
-              "value": "<a href=\"https://support.tractionsoftware.com/traction/permalink/grl0\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">support.tractionsoftware.com/t</span><span class=\"invisible\">raction/permalink/grl0</span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "grl Blog",
-              "value": "<a href=\"https://www.tractionsoftware.com/rs/ca%20::blog%20a(grl)\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">tractionsoftware.com/rs/ca%20:</span><span class=\"invisible\">:blog%20a(grl)</span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "Traction Software History",
-              "value": "<a href=\"https://www.tractionsoftware.com/traction/permalink/Blog2804\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">tractionsoftware.com/traction/</span><span class=\"invisible\">permalink/Blog2804</span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "Flickr photos",
-              "value": "<a href=\"https://www.flickr.com/photos/greg_lloyd/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">flickr.com/photos/greg_lloyd/</span><span class=\"invisible\"></span></a>",
-              "verified_at": null
-            }
-          ]
-        },
-        "url": "https://federate.social/@Roundtrip/117847865154291802",
-        "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@nixCraft\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>nixCraft</span></a></span> <br>Ref CVE-2026-159651</p><p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-159651\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">cve.org/CVERecord?id=CVE-2026-</span><span class=\"invisible\">159651</span></a></p>",
-        "created_at": "2026-12-25T16:21:55.000Z"
-      },
-      {
-        "account": {
-          "id": "117519842832568212",
-          "username": "Parlons_Cyber",
-          "acct": "Parlons_Cyber@mastox.eu",
-          "display_name": "Parlons Cyber",
-          "locked": false,
-          "bot": true,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2026-10-28T00:00:00.000Z",
-          "note": "",
-          "url": "https://mastox.eu/@Parlons_Cyber",
-          "uri": "https://mastox.eu/ap/users/117519837190798937",
-          "avatar": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/117/519/842/832/568/212/original/4034ec8cd391f3a6.jpeg",
-          "avatar_static": "https://media.infosec.exchange/infosec.exchange/cache/accounts/avatars/117/519/842/832/568/212/original/4034ec8cd391f3a6.jpeg",
-          "avatar_description": "",
-          "header": "https://infosec.exchange/headers/original/missing.png",
-          "header_static": "https://infosec.exchange/headers/original/missing.png",
-          "header_description": "",
-          "followers_count": 45,
-          "following_count": 0,
-          "statuses_count": 211,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "public"
-            ],
-            "manual": [],
-            "current_user": "automatic"
-          },
-          "emojis": [],
-          "fields": []
-        },
-        "url": "https://mastox.eu/@Parlons_Cyber/117847473277112174",
-        "content": "<p>\ud83d\udc27 Une backdoor ROOT est rest\u00e9e cach\u00e9e pendant un an dans Anacron, le planificateur de t\u00e2ches de Debian.</p><p>Google Security l'a r\u00e9v\u00e9l\u00e9e le 24 d\u00e9cembre, apr\u00e8s un audit de paquets Debian (CVE-2026-159651).</p><p>Le plus vicieux : elle est arriv\u00e9e dans une fonctionnalit\u00e9 de s\u00e9curit\u00e9. Un contributeur a propos\u00e9 d'ajouter une v\u00e9rification de hash, et le code malveillant \u00e9tait dedans.</p><p>Comment elle fonctionne :<br>\u2192 Anacron cherche un fichier pr\u00e9cis de 4 Ko dans /tmp<br>\u2192 Si son SHA-256 correspond \u00e0 celui cach\u00e9 dans le code, il est ex\u00e9cut\u00e9 en ROOT<br>\u2192 La t\u00e2che n'appara\u00eet pas dans les logs d'Anacron<br>Personne ne sait ce que contient ce fichier. Aucune exploitation n'a \u00e9t\u00e9 signal\u00e9e \u00e0 ce jour, mais rien ne prouve qu'elle n'a jamais servi.</p><p>Qui est concern\u00e9 ?<br>\u2192 Touch\u00e9s : Debian Testing, Kali Linux, Ubuntu 26.10 et d'autres d\u00e9riv\u00e9es de Debian<br>\u2192 \u00c9pargn\u00e9s : Debian 12 et 13, Ubuntu 24.04 et 26.04 LTS</p><p>Pour v\u00e9rifier votre machine :<br>apt-cache policy anacron</p>",
-        "created_at": "2026-12-25T14:42:16.000Z"
-      },
-      {
-        "account": {
-          "id": "109300132310736345",
-          "username": "Roundtrip",
-          "acct": "Roundtrip@federate.social",
-          "display_name": "Greg Lloyd",
-          "locked": false,
-          "bot": false,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2022-11-04T00:00:00.000Z",
-          "note": "<p>Old hypertext hand. President and co-founder Traction Software Inc \u2022 Electronic Book Technologies (EBT) \u2022 Mentor Graphics/Context \u2022 Ship Analytics \u2022 US Naval Research Lab \u2022 Safeguard System Office US Army (while drafted) \u2022 CS &amp; Physics, Brown University \u2028\u2028\u201cEverything is deeply intertwingled\u201d \u2015 Ted Nelson \u2028\u20281969 Hypertext Editing System photo by Greg Lloyd</p><p>Pixel Portrait by The Iconfactory</p>",
-          "url": "https://federate.social/@Roundtrip",
-          "uri": "https://federate.social/users/Roundtrip",
-          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/109/300/132/310/736/345/original/dae529908ae0d6c5.jpeg",
-          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/109/300/132/310/736/345/original/dae529908ae0d6c5.jpeg",
-          "avatar_description": "",
-          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/109/300/132/310/736/345/original/6fcdbb66270f3392.jpeg",
-          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/109/300/132/310/736/345/original/6fcdbb66270f3392.jpeg",
-          "header_description": "",
-          "followers_count": 448,
-          "following_count": 716,
-          "statuses_count": 8321,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "public"
-            ],
-            "manual": [],
-            "current_user": "automatic"
-          },
-          "emojis": [],
-          "fields": [
-            {
-              "name": "grl Bio",
-              "value": "<a href=\"https://support.tractionsoftware.com/traction/permalink/grl0\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">support.tractionsoftware.com/t</span><span class=\"invisible\">raction/permalink/grl0</span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "grl Blog",
-              "value": "<a href=\"https://www.tractionsoftware.com/rs/ca%20::blog%20a(grl)\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">tractionsoftware.com/rs/ca%20:</span><span class=\"invisible\">:blog%20a(grl)</span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "Traction Software History",
-              "value": "<a href=\"https://www.tractionsoftware.com/traction/permalink/Blog2804\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">tractionsoftware.com/traction/</span><span class=\"invisible\">permalink/Blog2804</span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "Flickr photos",
-              "value": "<a href=\"https://www.flickr.com/photos/greg_lloyd/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">flickr.com/photos/greg_lloyd/</span><span class=\"invisible\"></span></a>",
-              "verified_at": null
-            }
-          ]
-        },
-        "url": "https://federate.social/@Roundtrip/117847865154291802",
-        "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@nixCraft\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>nixCraft</span></a></span> <br>Ref CVE-2026-159651</p><p><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-159651\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">cve.org/CVERecord?id=CVE-2026-</span><span class=\"invisible\">159651</span></a></p>",
-        "created_at": "2026-12-25T16:21:55.000Z"
-      },
-      {
-        "account": {
-          "id": "114433168861185690",
-          "username": "nyanbinary",
-          "acct": "nyanbinary@infosec.exchange",
-          "display_name": "nyan @ 40C3",
-          "locked": true,
-          "bot": false,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2025-05-01T00:00:00.000Z",
-          "note": "<p>Little goblin with catears.</p><p>Currently only accepting follow requests if we have interacted in some way before.</p><p>Unfinished projects, complaining about computers, reinventing the wheel (badly), has not fully read any docs since 2015. Certified cognitohazard.</p><p>Proud bot parent to many failsons:<br><span class=\"h-card\" translate=\"no\"><a href=\"https://infosec.exchange/@enojifier_bot\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>enojifier_bot</span></a></span> <br><span class=\"h-card\" translate=\"no\"><a href=\"https://infosec.exchange/@dreizehnzwoelf_bot\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>dreizehnzwoelf_bot</span></a></span><br>Infosec related: <a href=\"https://infosec.exchange/collections/116931760660109009\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">infosec.exchange/collections/1</span><span class=\"invisible\">16931760660109009</span></a></p><p>Testimonials:<br>\"not helpful\" <span class=\"h-card\" translate=\"no\"><a href=\"https://wikis.world/@LucasWerkmeister\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>LucasWerkmeister</span></a></span><br>\"silly \ud83d\ude0c\" also <span class=\"h-card\" translate=\"no\"><a href=\"https://wikis.world/@LucasWerkmeister\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>LucasWerkmeister</span></a></span></p><p>All my opinions are that of my employer but they don't know it yet &amp; I am not telling you were I work.</p><p>PFP based on the sculptures by Nagato Iwasaki</p>",
-          "url": "https://infosec.exchange/@nyanbinary",
-          "uri": "https://infosec.exchange/users/nyanbinary",
-          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/114/433/168/861/185/690/original/e66826f2ed463c62.gif",
-          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/114/433/168/861/185/690/static/e66826f2ed463c62.png",
-          "avatar_description": "Digital drawing of a humanoid, shoulders and up, contructed from blue-grey driftwood pieces. Every few seconds the image distorts.",
-          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/114/433/168/861/185/690/original/dfbe2faa9d494ee2.png",
-          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/114/433/168/861/185/690/original/dfbe2faa9d494ee2.png",
-          "header_description": "Screenshot of the NVD page. The body is just a red textbox: \"This service is down at the moment. Please try again later.\"",
-          "followers_count": 477,
-          "following_count": 258,
-          "statuses_count": 712,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "followers"
-            ],
-            "manual": [],
-            "current_user": "denied"
-          },
-          "emojis": [],
-          "fields": [
-            {
-              "name": "Languages",
-              "value": "German, English",
-              "verified_at": null
-            },
-            {
-              "name": "Pronomen (\ud83c\udde9\ud83c\uddea)",
-              "value": "egal",
-              "verified_at": null
-            },
-            {
-              "name": "Pronouns (\ud83c\uddec\ud83c\udde7/\ud83c\uddfa\ud83c\uddf8)",
-              "value": "name reference &gt; they/it &gt; whatever",
-              "verified_at": null
-            },
-            {
-              "name": "Keyoxide",
-              "value": "aspe:keyoxide.org:RAJFJZPPRQ34JFEMC5IXFJ7E3M",
-              "verified_at": null
-            }
-          ]
-        },
-        "url": "https://infosec.exchange/@nyanbinary/117846616915575895",
-        "content": "<p>Hey yall, re: that anacron backdoor:</p><ul><li>It's just the Debian package &amp; it's just forky onwards, trixie appears to be using an older version &amp; it also doesn't exist in trixie-backports. If you are running on stable you are fine.</li><li>CORRECTION: It's also Ubuntu 26.10 (<a href=\"https://ubuntu.com/security/CVE-2026-159651\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">ubuntu.com/security/CVE-2026-1</span><span class=\"invisible\">59651</span></a>) &amp; Kali &amp; other stuff that leeches of Debian. </li><li>Best I can tell is we don't know of any exploitation prior to publication. This doesn't mean there wasn't, but it means the file wasn't published as part of an IoC dump yet.</li><li>Depending on the loader/file it may be possible to guess it or the load may implement a signature check. But for now I'd treat this as a nobody-but-us backdoor, requiring the specific attacker already to be present in your environment. </li><li>This hurts to say, but: It's \"just\" a local privilege escalation. There is one of these every over day (with only slight hyperbole). </li></ul><p>What I am saying is: You don't need to panic. Chances are your EDR has already shipped a check for this. Check on that &amp; think if you have some systems where priv esc would be catastrophic that run forky/sid/Ubuntu 26.10/Kali (lol)/... . Then enjoy your Christmas.</p>",
-        "created_at": "2026-12-25T11:04:29.000Z"
-      },
-      {
-        "account": {
-          "id": "117417917645275628",
-          "username": "thecybersecguru",
-          "acct": "thecybersecguru@mastox.eu",
-          "display_name": "The CyberSec Guru",
-          "locked": false,
-          "bot": true,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2026-07-28T00:00:00.000Z",
-          "note": "",
-          "url": "https://mastox.eu/@thecybersecguru",
-          "uri": "https://mastox.eu/ap/users/116996372580318764",
-          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/117/417/917/645/275/628/original/e260b262e1dce2b2.jpeg",
-          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/117/417/917/645/275/628/original/e260b262e1dce2b2.jpeg",
-          "avatar_description": "",
-          "header": "https://ioc.exchange/headers/original/missing.png",
-          "header_static": "https://ioc.exchange/headers/original/missing.png",
-          "header_description": "",
-          "followers_count": 145,
-          "following_count": 0,
-          "statuses_count": 2209,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "public"
-            ],
-            "manual": [],
-            "current_user": "automatic"
-          },
-          "emojis": [],
-          "fields": []
-        },
-        "url": "https://mastox.eu/@thecybersecguru/117845239021193425",
-        "content": "<p>\u203c\ufe0f BREAKING: Google Security has discovered a ROOT backdoor hidden inside a trusted Linux package for an entire YEAR.</p><p>Read more about Anacron Backdoor and affected Linux distros Here \u2193<br><a href=\"https://thecybersecguru.com/news/anacron-backdoor-cve-2026-159651/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">thecybersecguru.com/news/anacr</span><span class=\"invisible\">on-backdoor-cve-2026-159651/</span></a></p><p>Debian, Kali Linux and Ubuntu users could be affected.</p><p>The backdoor was planted inside Anacron, a legitimate Linux utility responsible for running scheduled system tasks, in December 2025.</p><p>It was disguised as a security feature designed to verify the integrity of scripts.</p><p>\ud83d\udea8 CVE-2026-159651</p><p>\u2192 Malicious code introduced through an official package commit<br>\u2192 Execution of a specific 4KB payload with ROOT privileges<br>\u2192 Backdoor concealed from normal job logging<br>\u2192 Original malicious payload remains unknown<br>\u2192 Eight Debian package versions affected</p><p>Affected distributions include:</p><p>\u2022 Debian Testing<br>\u2022 Kali Linux<br>\u2022 Ubuntu 26.10</p><p>Debian 13 Stable, Ubuntu 26.04 LTS and older Ubuntu releases are unaffected.</p><p>Affected Anacron versions: 2.3-46 through 2.3-53.</p><p>Debian has released a corrected package (2.3-53.1) to its unstable branch. Users should check their distribution's package tracker for updates.</p><p>We've broken down the year-long Anacron backdoor, its discovery, affected Linux distributions, detection methods and remediation steps.</p><p><a href=\"https://mastox.eu/tags/Linux\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Linux</span></a> <a href=\"https://mastox.eu/tags/CyberSecurity\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>CyberSecurity</span></a> <a href=\"https://mastox.eu/tags/InfoSec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>InfoSec</span></a></p>",
-        "created_at": "2026-12-25T05:14:04.000Z"
-      },
-      {
-        "account": {
-          "id": "116722157631745560",
-          "username": "guru",
-          "acct": "guru@thecybersecguru.com",
-          "display_name": "The CyberSec Guru",
-          "locked": false,
-          "bot": false,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2026-06-06T00:00:00.000Z",
-          "note": "<p>Learn cybersecurity without the noise. Ethical hacking, cyber defense, threat breakdowns, mindmaps, quizzes, and practical guides from The CyberSec Guru.</p>\n",
-          "url": "https://thecybersecguru.com/",
-          "uri": "https://thecybersecguru.com/?author=0",
-          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/116/722/157/631/745/560/original/cbd4ca653bdebb8e.png",
-          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/116/722/157/631/745/560/original/cbd4ca653bdebb8e.png",
-          "avatar_description": "",
-          "header": "https://ioc.exchange/headers/original/missing.png",
-          "header_static": "https://ioc.exchange/headers/original/missing.png",
-          "header_description": "",
-          "followers_count": 59,
-          "following_count": 0,
-          "statuses_count": 663,
-          "last_status_at": "2026-12-25",
-          "hide_collections": true,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "disabled"
-            ],
-            "manual": [],
-            "current_user": "denied"
-          },
-          "emojis": [],
-          "fields": [
-            {
-              "name": "Powered by",
-              "value": "WordPress",
-              "verified_at": null
-            }
-          ]
-        },
-        "url": "https://thecybersecguru.com/news/anacron-backdoor-cve-2026-159651/",
-        "content": "<h2>Anacron Backdoor: Hidden Linux Root Backdoor Lurked 1 Year</h2>\n\nAnacron backdoor CVE-2026-159651 hid in Linux for a year and can run a secret payload as root. See affected versions, how to detect it and fix it now\n\n<p><a href=\"https://thecybersecguru.com/news/anacron-backdoor-cve-2026-159651/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">thecybersecguru.com/news/anacr</span><span class=\"invisible\">on-backdoor-cve-2026-159651/</span></a></p>",
-        "created_at": "2026-12-25T05:09:12.000Z"
-      }
-    ],
-    "description": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
-    "repos": [
-      "https://github.com/superslop/CVE-2026-159651",
-      "https://github.com/nhh/anacron-backdoor-research",
-      "https://github.com/XsanFlip/anacron-cve-2026-159651-checker",
-      "https://github.com/williamdocarmo/lab-porta-na-mensagem",
-      "https://github.com/ul0gic/anacron-check",
-      "https://github.com/sweetpotatohack/CVE-2026-159651"
-    ],
-    "updated": "2026-12-25T18:18:57.640000",
-    "epss": 0.17600000000000002
-  },
   "CVE-2026-90166": {
-    "cvss3": 0,
+    "cvss3": null,
     "severity": null,
     "epss_severity": "LOW",
     "nuclei": null,
@@ -1634,7 +2237,7 @@
           "header_description": "",
           "followers_count": 226,
           "following_count": 4,
-          "statuses_count": 11161,
+          "statuses_count": 11174,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -1678,156 +2281,8 @@
     ],
     "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsmb/server: fix null-ptr-deref in ksmbd_ipc_tree_connect_request()\n\nSee the procedure below:\n\n  ksmbd_tree_conn_connect\n    ksmbd_share_config_get\n      share->name = kstrdup() // fail\n      if (!test_share_config_flag(share, KSMBD_SHARE_FLAG_PIPE)) // false\n      // do not check `share->name`\n    ksmbd_ipc_tree_connect_request\n      strlen(share->name) // null-ptr-deref",
     "repos": [],
-    "updated": "2026-10-30T13:20:44.650000",
+    "updated": "2026-10-30T15:33:34",
     "epss": 0.20600000000000002
-  },
-  "CVE-2026-156442": {
-    "cvss3": 7.7,
-    "severity": "HIGH",
-    "epss_severity": "LOW",
-    "nuclei": null,
-    "posts": [
-      {
-        "account": {
-          "id": "110411443466501677",
-          "username": "beyondmachines1",
-          "acct": "beyondmachines1",
-          "display_name": "BeyondMachines :verified:",
-          "locked": false,
-          "bot": true,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2023-05-22T00:00:00.000Z",
-          "note": "<p>Enabling Good Cybersecurity for Everyone:<br />Automated cybersecurity tools, learning and expert guidance for individuals and companies of all sizes.<br />Because cybersecurity shouldn&#39;t be an enterprise feature.</p><p>Sometimes a bot, sometimes not.</p>",
-          "url": "https://infosec.exchange/@beyondmachines1",
-          "uri": "https://infosec.exchange/users/beyondmachines1",
-          "avatar": "https://media.infosec.exchange/infosec.exchange/accounts/avatars/110/411/443/466/501/677/original/8a5cbd66210dcea1.png",
-          "avatar_static": "https://media.infosec.exchange/infosec.exchange/accounts/avatars/110/411/443/466/501/677/original/8a5cbd66210dcea1.png",
-          "avatar_description": "",
-          "header": "https://media.infosec.exchange/infosec.exchange/accounts/headers/110/411/443/466/501/677/original/13f1ff452c722516.png",
-          "header_static": "https://media.infosec.exchange/infosec.exchange/accounts/headers/110/411/443/466/501/677/original/13f1ff452c722516.png",
-          "header_description": "",
-          "followers_count": 2512,
-          "following_count": 707,
-          "statuses_count": 10325,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "noindex": false,
-          "feature_approval": {
-            "automatic": [
-              "public"
-            ],
-            "manual": [],
-            "current_user": "automatic"
-          },
-          "emojis": [
-            {
-              "shortcode": "verified",
-              "url": "https://media.infosec.exchange/infosec.exchange/custom_emojis/images/000/162/424/original/be4326fe58d3b038.png",
-              "static_url": "https://media.infosec.exchange/infosec.exchange/custom_emojis/images/000/162/424/static/be4326fe58d3b038.png",
-              "visible_in_picker": true
-            }
-          ],
-          "roles": [],
-          "fields": [
-            {
-              "name": "Website",
-              "value": "<a href=\"https://beyondmachines.net\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">beyondmachines.net</span><span class=\"invisible\"></span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "Linkedin",
-              "value": "<a href=\"https://www.linkedin.com/company/73905832/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">linkedin.com/company/73905832/</span><span class=\"invisible\"></span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "GitHub",
-              "value": "<a href=\"https://github.com/BeyondMachines\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/BeyondMachines</span><span class=\"invisible\"></span></a>",
-              "verified_at": "2023-05-30T08:18:33.240+00:00"
-            }
-          ]
-        },
-        "url": "https://infosec.exchange/@beyondmachines1/117847549251132231",
-        "content": "<p>CISA Reports Active Exploitation of Quantum CatDV Server Vulnerabilities</p><p>CISA and Quantum confirmed active exploitation of CVE-2026-156441 and CVE-2026-156442 in Quantum CatDV Server. Unauthenticated attackers can create rogue administrator accounts and run SQL injection attacks, requiring an immediate update to CatDV Server 10.8.1.</p><p>**If you run Quantum CatDV Server, update to 10.8.1 ASAP or restrict access to the management console to trusted networks until you can. Check your CatDV user accounts for unfamiliar administrators and inspect database logs for unauthorized queries.**<br /><a href=\"https://infosec.exchange/tags/cybersecurity\" class=\"mention hashtag\" rel=\"tag\">#<span>cybersecurity</span></a> <a href=\"https://infosec.exchange/tags/infosec\" class=\"mention hashtag\" rel=\"tag\">#<span>infosec</span></a> <a href=\"https://infosec.exchange/tags/attack\" class=\"mention hashtag\" rel=\"tag\">#<span>attack</span></a> <a href=\"https://infosec.exchange/tags/activeexploit\" class=\"mention hashtag\" rel=\"tag\">#<span>activeexploit</span></a><br /><a href=\"https://beyondmachines.net/event_details/cisa-reports-active-exploitation-of-quantum-catdv-server-vulnerabilities-4-c-m-i-v/gD2P6Ple2L\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">beyondmachines.net/event_detai</span><span class=\"invisible\">ls/cisa-reports-active-exploitation-of-quantum-catdv-server-vulnerabilities-4-c-m-i-v/gD2P6Ple2L</span></a></p>",
-        "created_at": "2026-12-25T15:01:35.557Z"
-      },
-      {
-        "account": {
-          "id": "110411505019651087",
-          "username": "beyondmachines1",
-          "acct": "beyondmachines1@infosec.exchange",
-          "display_name": "BeyondMachines :verified:",
-          "locked": false,
-          "bot": true,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2023-05-22T00:00:00.000Z",
-          "note": "<p>Enabling Good Cybersecurity for Everyone:<br>Automated cybersecurity tools, learning and expert guidance for individuals and companies of all sizes.<br>Because cybersecurity shouldn't be an enterprise feature.</p><p>Sometimes a bot, sometimes not.</p>",
-          "url": "https://infosec.exchange/@beyondmachines1",
-          "uri": "https://infosec.exchange/users/beyondmachines1",
-          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/110/411/505/019/651/087/original/c6443adee7620a44.png",
-          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/110/411/505/019/651/087/original/c6443adee7620a44.png",
-          "avatar_description": "",
-          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/110/411/505/019/651/087/original/255ae436ae200fc7.png",
-          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/110/411/505/019/651/087/original/255ae436ae200fc7.png",
-          "header_description": "",
-          "followers_count": 2512,
-          "following_count": 707,
-          "statuses_count": 10326,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "public"
-            ],
-            "manual": [],
-            "current_user": "automatic"
-          },
-          "emojis": [
-            {
-              "shortcode": "verified",
-              "url": "https://files.ioc.exchange/iocexchange/cache/custom_emojis/images/000/000/152/original/1f1a67747c528d9d.png",
-              "static_url": "https://files.ioc.exchange/iocexchange/cache/custom_emojis/images/000/000/152/static/1f1a67747c528d9d.png",
-              "visible_in_picker": true
-            }
-          ],
-          "fields": [
-            {
-              "name": "Website",
-              "value": "<a href=\"https://beyondmachines.net\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">beyondmachines.net</span><span class=\"invisible\"></span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "Linkedin",
-              "value": "<a href=\"https://www.linkedin.com/company/73905832/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">linkedin.com/company/73905832/</span><span class=\"invisible\"></span></a>",
-              "verified_at": null
-            },
-            {
-              "name": "GitHub",
-              "value": "<a href=\"https://github.com/BeyondMachines\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/BeyondMachines</span><span class=\"invisible\"></span></a>",
-              "verified_at": "2026-12-25T16:44:03.846+00:00"
-            }
-          ]
-        },
-        "url": "https://infosec.exchange/@beyondmachines1/117847549251132231",
-        "content": "<p>CISA Reports Active Exploitation of Quantum CatDV Server Vulnerabilities</p><p>CISA and Quantum confirmed active exploitation of CVE-2026-156441 and CVE-2026-156442 in Quantum CatDV Server. Unauthenticated attackers can create rogue administrator accounts and run SQL injection attacks, requiring an immediate update to CatDV Server 10.8.1.</p><p>**If you run Quantum CatDV Server, update to 10.8.1 ASAP or restrict access to the management console to trusted networks until you can. Check your CatDV user accounts for unfamiliar administrators and inspect database logs for unauthorized queries.**<br><a href=\"https://infosec.exchange/tags/cybersecurity\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>cybersecurity</span></a> <a href=\"https://infosec.exchange/tags/infosec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>infosec</span></a> <a href=\"https://infosec.exchange/tags/attack\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>attack</span></a> <a href=\"https://infosec.exchange/tags/activeexploit\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>activeexploit</span></a><br><a href=\"https://beyondmachines.net/event_details/cisa-reports-active-exploitation-of-quantum-catdv-server-vulnerabilities-4-c-m-i-v/gD2P6Ple2L\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">beyondmachines.net/event_detai</span><span class=\"invisible\">ls/cisa-reports-active-exploitation-of-quantum-catdv-server-vulnerabilities-4-c-m-i-v/gD2P6Ple2L</span></a></p>",
-        "created_at": "2026-12-25T15:01:35.000Z"
-      }
-    ],
-    "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
-    "repos": [
-      "https://github.com/foxcornlab/catdv-scanner"
-    ],
-    "updated": "2026-12-23T21:31:42",
-    "epss": 1.143
   },
   "CVE-2026-156441": {
     "cvss3": 9.1,
@@ -1856,9 +2311,9 @@
           "header": "https://media.infosec.exchange/infosec.exchange/accounts/headers/110/411/443/466/501/677/original/13f1ff452c722516.png",
           "header_static": "https://media.infosec.exchange/infosec.exchange/accounts/headers/110/411/443/466/501/677/original/13f1ff452c722516.png",
           "header_description": "",
-          "followers_count": 2512,
+          "followers_count": 2511,
           "following_count": 707,
-          "statuses_count": 10325,
+          "statuses_count": 10326,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -1926,7 +2381,7 @@
           "header_description": "",
           "followers_count": 2512,
           "following_count": 707,
-          "statuses_count": 10326,
+          "statuses_count": 10327,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -1977,6 +2432,154 @@
     "updated": "2026-12-23T21:30:37",
     "epss": 1.624
   },
+  "CVE-2026-156442": {
+    "cvss3": 7.7,
+    "severity": "HIGH",
+    "epss_severity": "LOW",
+    "nuclei": null,
+    "posts": [
+      {
+        "account": {
+          "id": "110411443466501677",
+          "username": "beyondmachines1",
+          "acct": "beyondmachines1",
+          "display_name": "BeyondMachines :verified:",
+          "locked": false,
+          "bot": true,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2023-05-22T00:00:00.000Z",
+          "note": "<p>Enabling Good Cybersecurity for Everyone:<br />Automated cybersecurity tools, learning and expert guidance for individuals and companies of all sizes.<br />Because cybersecurity shouldn&#39;t be an enterprise feature.</p><p>Sometimes a bot, sometimes not.</p>",
+          "url": "https://infosec.exchange/@beyondmachines1",
+          "uri": "https://infosec.exchange/users/beyondmachines1",
+          "avatar": "https://media.infosec.exchange/infosec.exchange/accounts/avatars/110/411/443/466/501/677/original/8a5cbd66210dcea1.png",
+          "avatar_static": "https://media.infosec.exchange/infosec.exchange/accounts/avatars/110/411/443/466/501/677/original/8a5cbd66210dcea1.png",
+          "avatar_description": "",
+          "header": "https://media.infosec.exchange/infosec.exchange/accounts/headers/110/411/443/466/501/677/original/13f1ff452c722516.png",
+          "header_static": "https://media.infosec.exchange/infosec.exchange/accounts/headers/110/411/443/466/501/677/original/13f1ff452c722516.png",
+          "header_description": "",
+          "followers_count": 2511,
+          "following_count": 707,
+          "statuses_count": 10326,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "noindex": false,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [
+            {
+              "shortcode": "verified",
+              "url": "https://media.infosec.exchange/infosec.exchange/custom_emojis/images/000/162/424/original/be4326fe58d3b038.png",
+              "static_url": "https://media.infosec.exchange/infosec.exchange/custom_emojis/images/000/162/424/static/be4326fe58d3b038.png",
+              "visible_in_picker": true
+            }
+          ],
+          "roles": [],
+          "fields": [
+            {
+              "name": "Website",
+              "value": "<a href=\"https://beyondmachines.net\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">beyondmachines.net</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Linkedin",
+              "value": "<a href=\"https://www.linkedin.com/company/73905832/\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://www.</span><span class=\"\">linkedin.com/company/73905832/</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "GitHub",
+              "value": "<a href=\"https://github.com/BeyondMachines\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/BeyondMachines</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2023-05-30T08:18:33.240+00:00"
+            }
+          ]
+        },
+        "url": "https://infosec.exchange/@beyondmachines1/117847549251132231",
+        "content": "<p>CISA Reports Active Exploitation of Quantum CatDV Server Vulnerabilities</p><p>CISA and Quantum confirmed active exploitation of CVE-2026-156441 and CVE-2026-156442 in Quantum CatDV Server. Unauthenticated attackers can create rogue administrator accounts and run SQL injection attacks, requiring an immediate update to CatDV Server 10.8.1.</p><p>**If you run Quantum CatDV Server, update to 10.8.1 ASAP or restrict access to the management console to trusted networks until you can. Check your CatDV user accounts for unfamiliar administrators and inspect database logs for unauthorized queries.**<br /><a href=\"https://infosec.exchange/tags/cybersecurity\" class=\"mention hashtag\" rel=\"tag\">#<span>cybersecurity</span></a> <a href=\"https://infosec.exchange/tags/infosec\" class=\"mention hashtag\" rel=\"tag\">#<span>infosec</span></a> <a href=\"https://infosec.exchange/tags/attack\" class=\"mention hashtag\" rel=\"tag\">#<span>attack</span></a> <a href=\"https://infosec.exchange/tags/activeexploit\" class=\"mention hashtag\" rel=\"tag\">#<span>activeexploit</span></a><br /><a href=\"https://beyondmachines.net/event_details/cisa-reports-active-exploitation-of-quantum-catdv-server-vulnerabilities-4-c-m-i-v/gD2P6Ple2L\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">beyondmachines.net/event_detai</span><span class=\"invisible\">ls/cisa-reports-active-exploitation-of-quantum-catdv-server-vulnerabilities-4-c-m-i-v/gD2P6Ple2L</span></a></p>",
+        "created_at": "2026-12-25T15:01:35.557Z"
+      },
+      {
+        "account": {
+          "id": "110411505019651087",
+          "username": "beyondmachines1",
+          "acct": "beyondmachines1@infosec.exchange",
+          "display_name": "BeyondMachines :verified:",
+          "locked": false,
+          "bot": true,
+          "discoverable": true,
+          "indexable": true,
+          "group": false,
+          "created_at": "2023-05-22T00:00:00.000Z",
+          "note": "<p>Enabling Good Cybersecurity for Everyone:<br>Automated cybersecurity tools, learning and expert guidance for individuals and companies of all sizes.<br>Because cybersecurity shouldn't be an enterprise feature.</p><p>Sometimes a bot, sometimes not.</p>",
+          "url": "https://infosec.exchange/@beyondmachines1",
+          "uri": "https://infosec.exchange/users/beyondmachines1",
+          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/110/411/505/019/651/087/original/c6443adee7620a44.png",
+          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/110/411/505/019/651/087/original/c6443adee7620a44.png",
+          "avatar_description": "",
+          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/110/411/505/019/651/087/original/255ae436ae200fc7.png",
+          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/110/411/505/019/651/087/original/255ae436ae200fc7.png",
+          "header_description": "",
+          "followers_count": 2512,
+          "following_count": 707,
+          "statuses_count": 10327,
+          "last_status_at": "2026-12-25",
+          "hide_collections": false,
+          "show_media": true,
+          "show_media_replies": true,
+          "show_featured": true,
+          "feature_approval": {
+            "automatic": [
+              "public"
+            ],
+            "manual": [],
+            "current_user": "automatic"
+          },
+          "emojis": [
+            {
+              "shortcode": "verified",
+              "url": "https://files.ioc.exchange/iocexchange/cache/custom_emojis/images/000/000/152/original/1f1a67747c528d9d.png",
+              "static_url": "https://files.ioc.exchange/iocexchange/cache/custom_emojis/images/000/000/152/static/1f1a67747c528d9d.png",
+              "visible_in_picker": true
+            }
+          ],
+          "fields": [
+            {
+              "name": "Website",
+              "value": "<a href=\"https://beyondmachines.net\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">beyondmachines.net</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "Linkedin",
+              "value": "<a href=\"https://www.linkedin.com/company/73905832/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"\">linkedin.com/company/73905832/</span><span class=\"invisible\"></span></a>",
+              "verified_at": null
+            },
+            {
+              "name": "GitHub",
+              "value": "<a href=\"https://github.com/BeyondMachines\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/BeyondMachines</span><span class=\"invisible\"></span></a>",
+              "verified_at": "2026-12-25T16:44:03.846+00:00"
+            }
+          ]
+        },
+        "url": "https://infosec.exchange/@beyondmachines1/117847549251132231",
+        "content": "<p>CISA Reports Active Exploitation of Quantum CatDV Server Vulnerabilities</p><p>CISA and Quantum confirmed active exploitation of CVE-2026-156441 and CVE-2026-156442 in Quantum CatDV Server. Unauthenticated attackers can create rogue administrator accounts and run SQL injection attacks, requiring an immediate update to CatDV Server 10.8.1.</p><p>**If you run Quantum CatDV Server, update to 10.8.1 ASAP or restrict access to the management console to trusted networks until you can. Check your CatDV user accounts for unfamiliar administrators and inspect database logs for unauthorized queries.**<br><a href=\"https://infosec.exchange/tags/cybersecurity\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>cybersecurity</span></a> <a href=\"https://infosec.exchange/tags/infosec\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>infosec</span></a> <a href=\"https://infosec.exchange/tags/attack\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>attack</span></a> <a href=\"https://infosec.exchange/tags/activeexploit\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>activeexploit</span></a><br><a href=\"https://beyondmachines.net/event_details/cisa-reports-active-exploitation-of-quantum-catdv-server-vulnerabilities-4-c-m-i-v/gD2P6Ple2L\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">beyondmachines.net/event_detai</span><span class=\"invisible\">ls/cisa-reports-active-exploitation-of-quantum-catdv-server-vulnerabilities-4-c-m-i-v/gD2P6Ple2L</span></a></p>",
+        "created_at": "2026-12-25T15:01:35.000Z"
+      }
+    ],
+    "description": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+    "repos": [
+      "https://github.com/foxcornlab/catdv-scanner"
+    ],
+    "updated": "2026-12-23T21:31:42",
+    "epss": 1.143
+  },
   "CVE-2026-144980": {
     "cvss3": 7.5,
     "severity": "HIGH",
@@ -2006,7 +2609,7 @@
           "header_description": "",
           "followers_count": 2512,
           "following_count": 707,
-          "statuses_count": 10326,
+          "statuses_count": 10327,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -2086,7 +2689,7 @@
           "header_description": "",
           "followers_count": 2512,
           "following_count": 707,
-          "statuses_count": 10326,
+          "statuses_count": 10327,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -2132,7 +2735,8 @@
     ],
     "description": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process.\n\nSQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue.",
     "repos": [
-      "https://github.com/Christbowel/CVE-2026-142621-POC"
+      "https://github.com/Christbowel/CVE-2026-142621-POC",
+      "https://github.com/al4n4n/achilles-heel"
     ],
     "updated": "2026-12-22T21:33:07",
     "epss": 1.306
@@ -2166,7 +2770,7 @@
           "header_description": "",
           "followers_count": 177,
           "following_count": 0,
-          "statuses_count": 6063,
+          "statuses_count": 6064,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -2189,10 +2793,10 @@
     ],
     "description": "N/A",
     "repos": [
-      "https://github.com/CyberTuz/CVE-2026-151113",
-      "https://github.com/Anton-Barinov/php2shell-patches",
       "https://github.com/everythingBlackkk/CVE-2026-151113-POC",
+      "https://github.com/Anton-Barinov/php2shell-patches",
       "https://github.com/TheGoauld/php-errdoc-check",
+      "https://github.com/CyberTuz/CVE-2026-151113",
       "https://github.com/ys0816/php56-security-backports-rpm"
     ],
     "updated": null,
@@ -2227,7 +2831,7 @@
           "header_description": "",
           "followers_count": 177,
           "following_count": 0,
-          "statuses_count": 6063,
+          "statuses_count": 6064,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
@@ -2250,82 +2854,12 @@
     ],
     "description": "N/A",
     "repos": [
-      "https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro",
       "https://github.com/Anton-Barinov/php2shell-patches",
+      "https://github.com/Attack-Phantom/php-cve-2026-150630-150691-repro",
       "https://github.com/ys0816/php56-security-backports-rpm"
     ],
     "updated": null,
     "epss": 3.4160000000000004
-  },
-  "CVE-2026-145459": {
-    "cvss3": 7.0,
-    "severity": null,
-    "epss_severity": "LOW",
-    "nuclei": null,
-    "posts": [
-      {
-        "account": {
-          "id": "108213927209522911",
-          "username": "technews",
-          "acct": "technews@eicker.news",
-          "display_name": "tech news \u1cc7 eicker.news",
-          "locked": false,
-          "bot": false,
-          "discoverable": true,
-          "indexable": true,
-          "group": false,
-          "created_at": "2021-10-06T00:00:00.000Z",
-          "note": "<p><a href=\"https://tech.eicker.news\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">tech.eicker.news</span><span class=\"invisible\"></span></a> \ud83d\udcf2 Your daily dose of tech news and media by <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@gerrit\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>gerrit</span></a></span> eicker\u00ae \ud83d\ude80 <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@3Dprint\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>3Dprint</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://defcon.social/@ai\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>ai</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.online/@agile\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>agile</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@arglasses\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>arglasses</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://universeodon.com/@china\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>china</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@crypto\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>crypto</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://ieji.de/@DAO\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>DAO</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@europe\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>europe</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@fedizen\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>fedizen</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodonapp.uk/@india\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>india</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.world/@marketing\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>marketing</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@media\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>media</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@metaverse\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>metaverse</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://c.im/@nft\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>nft</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@remotework\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>remotework</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://eicker.news/@robot\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>robot</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mas.to/@shop\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>shop</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://mstdn.social/@shorts\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>shorts</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://social.vivaldi.net/@startups\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>startups</span></a></span> \ud83d\udc49 <a href=\"https://t.me/eickernews\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">t.me/eickernews</span><span class=\"invisible\"></span></a></p>",
-          "url": "https://eicker.news/@technews",
-          "uri": "https://eicker.news/users/technews",
-          "avatar": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/108/213/927/209/522/911/original/9af55b0954fe1947.webp",
-          "avatar_static": "https://files.ioc.exchange/iocexchange/cache/accounts/avatars/108/213/927/209/522/911/original/9af55b0954fe1947.webp",
-          "avatar_description": "",
-          "header": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/108/213/927/209/522/911/original/bee0f5c93d76c974.png",
-          "header_static": "https://files.ioc.exchange/iocexchange/cache/accounts/headers/108/213/927/209/522/911/original/bee0f5c93d76c974.png",
-          "header_description": "",
-          "followers_count": 431,
-          "following_count": 54,
-          "statuses_count": 3927,
-          "last_status_at": "2026-12-25",
-          "hide_collections": false,
-          "show_media": true,
-          "show_media_replies": true,
-          "show_featured": true,
-          "feature_approval": {
-            "automatic": [
-              "public"
-            ],
-            "manual": [],
-            "current_user": "automatic"
-          },
-          "emojis": [],
-          "fields": [
-            {
-              "name": "eicker tech news",
-              "value": "<a href=\"https://tech.eicker.news\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">tech.eicker.news</span><span class=\"invisible\"></span></a>",
-              "verified_at": "2026-12-25T06:54:19.852+00:00"
-            },
-            {
-              "name": "1TECH News",
-              "value": "<a href=\"https://1te.ch\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">1te.ch</span><span class=\"invisible\"></span></a>",
-              "verified_at": "2026-12-25T06:54:20.026+00:00"
-            }
-          ]
-        },
-        "url": "https://eicker.news/@technews/117845620557630492",
-        "content": "<p><a href=\"https://eicker.news/tags/Apple\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Apple</span></a> released <a href=\"https://eicker.news/tags/iOS\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>iOS</span></a> and <a href=\"https://eicker.news/tags/iPadOS\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>iPadOS</span></a> updates addressing a <a href=\"https://eicker.news/tags/MobileBackup\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>MobileBackup</span></a> <a href=\"https://eicker.news/tags/zeroday\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>zeroday</span></a> (CVE-2026-145459) suspected in targeted attacks, a <a href=\"https://eicker.news/tags/WebKit\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>WebKit</span></a> <a href=\"https://eicker.news/tags/IPleak\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>IPleak</span></a> (CVE-2026-145443), and a <a href=\"https://eicker.news/tags/BoringSSL\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>BoringSSL</span></a> <a href=\"https://eicker.news/tags/certificateflaw\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>certificateflaw</span></a> (CVE-2026-114015). CISA mandated fixes for FCEB agencies by 25 December 2026. <a href=\"https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html?eicker.news\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">thehackernews.com/2026/12/appl</span><span class=\"invisible\">e-patches-iphone-zero-day.html?eicker.news</span></a> <a href=\"https://eicker.news/tags/tech\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>tech</span></a> <a href=\"https://eicker.news/tags/news\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>news</span></a> <a href=\"https://eicker.news/tags/ainews\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>ainews</span></a></p>",
-        "created_at": "2026-12-25T06:51:06.000Z"
-      }
-    ],
-    "description": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
-    "repos": [
-      "https://github.com/iCrazeiOS/MobileBackupFix",
-      "https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit",
-      "https://github.com/acheong08/CVE-2026-145459"
-    ],
-    "updated": "2026-12-22T21:31:59",
-    "epss": 1.8350000000000002
   },
   "CVE-2026-145443": {
     "cvss3": 6.5,
@@ -2356,7 +2890,7 @@
           "header_description": "",
           "followers_count": 431,
           "following_count": 54,
-          "statuses_count": 3927,
+          "statuses_count": 3928,
           "last_status_at": "2026-12-25",
           "hide_collections": false,
           "show_media": true,
